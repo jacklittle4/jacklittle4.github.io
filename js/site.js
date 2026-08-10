@@ -17,18 +17,43 @@
     });
   }
 
-  const revealItems = document.querySelectorAll('section, .project-card, .research-card, .cv-section');
-  if ('IntersectionObserver' in window) {
-    revealItems.forEach((item) => item.classList.add('reveal'));
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        }
+  // Scroll reveal: only elements below the fold are ever hidden, and a scroll/resize
+  // sweep plus a timed fallback guarantees nothing can stay invisible.
+  const revealItems = Array.from(document.querySelectorAll('section, .project-card, .research-card, .cv-section'));
+  if (!reduceMotion && window.innerHeight > 0) {
+    const inView = (el) => {
+      const rect = el.getBoundingClientRect();
+      return rect.top < window.innerHeight - 40 && rect.bottom > 0;
+    };
+    let pending = revealItems.filter((el) => !inView(el));
+    pending.forEach((el) => el.classList.add('reveal'));
+
+    let queued = false;
+    function sweep() {
+      queued = false;
+      pending = pending.filter((el) => {
+        if (!inView(el)) return true;
+        el.classList.add('is-visible');
+        return false;
       });
-    }, { threshold: 0.12 });
-    revealItems.forEach((item) => observer.observe(item));
+      if (!pending.length) {
+        window.removeEventListener('scroll', onScroll);
+        window.removeEventListener('resize', onScroll);
+      }
+    }
+    function onScroll() {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(sweep);
+    }
+
+    if (pending.length) {
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+      window.addEventListener('load', sweep);
+      requestAnimationFrame(sweep);
+      setTimeout(sweep, 900);
+    }
   }
 
   if (reduceMotion) return;
