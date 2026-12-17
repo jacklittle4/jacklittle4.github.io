@@ -132,8 +132,9 @@ def main(src,dest):
     groups=defaultdict(lambda:defaultdict(list))
     for row in json.loads(Path(src).read_text()):
         if row.get('track') and row.get('price') and row.get('url'):
-            u=row['url']
-            groups[up.urlsplit(u).hostname][u].append(row)
+            for key, url in [(row['id'], row['url']), (row['id']+'-alt',row.get('compare',{}).get('url'))]:
+                if url:
+                    groups[up.urlsplit(url).hostname][url].append({**row,"id":key})
     entries={}
     with cf.ThreadPoolExecutor(max_workers=8) as pool:
         for result in pool.map(read_domain,[list(v.items()) for v in groups.values()]):
