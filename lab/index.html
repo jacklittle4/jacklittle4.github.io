@@ -5,268 +5,159 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#191c20">
-<title>Jack’s Lab · Equipment list</title>
+<title>Jack’s Wishlist</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='%23ff692f'/%3E%3Cellipse transform='rotate(-35 16 16)' cx='16' cy='16' rx='17' ry='6' stroke='%231d2025' stroke-width='2' fill='none'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
 <style>
+:root{--ink:#1d242a;--muted:#56626c;--edge:#dce1e3;--hot:#fc773e;--gold:#bd670c;--paper:#f6f7f6;--title:'Space Grotesk',Arial,sans-serif}
 *{box-sizing:border-box}
-:root{--ink:#1c2024;--dim:#666d74;--line:#e0e1df;--paper:#f7f8f6;--fire:#ff7139;--orange:#bc430f;--mono:'JetBrains Mono',Consolas,monospace;--head:'Space Grotesk',Arial,sans-serif}
-body{margin:0;color:var(--ink);background:var(--paper);font:14px Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-button,input,select{font:inherit;color:inherit}button,select,a,input[type=checkbox]{cursor:pointer}button{border:0;background:none;padding:0}a{color:inherit}button,a,select{touch-action:manipulation}
-button,.btn,.link,nav a,.flex,.brand,.tools,.search,.tabs,.top,.filters,.maincell,.icon,.badge,.heading,.actions{display:flex;align-items:center}
-:focus-visible{outline:3px solid #ff976b;outline-offset:3px}
-button,.btn,.link{justify-content:center;gap:8px;font-size:13px;font-weight:600;text-decoration:none}
-svg{flex:none}body>header{background:white;border-bottom:1px solid var(--line)}
-.wrap{width:min(1152px,92%);margin:0 auto}
-.top,.heading{justify-content:space-between;gap:12px}.top{height:81px}
-.brand{font:700 24px var(--head);letter-spacing:-1px;gap:10px;text-decoration:none;white-space:nowrap}
-.brand svg{width:39px;height:39px}
-.tools,.actions{gap:10px}
-.search,.btn,select,input:not([type=checkbox]){border:1px solid #dadeda;background:#fff;border-radius:9px;min-height:40px;padding:0 14px;min-width:0}
-.search{padding:0 10px 0 13px;gap:9px;color:var(--dim);background:#fafbf9}
-.search:focus-within{border-color:var(--fire)}
-.search input[type=search]{border:0;outline:none;background:transparent;color:var(--ink);min-height:38px;width:176px;padding:0;font-size:13px}
-kbd{border:1px solid #dedfdf;padding:0 5px;background:white;border-radius:4px;font:12px/18px var(--mono)}
-.btn:hover,select:hover,.pencil:hover{background:#f1f2ef}
-.primary{background:var(--fire);border-color:transparent;color:#27190f}.primary:hover{background:#ff8856}
-.tabs{overflow-x:auto;scrollbar-width:none;gap:clamp(16px,2.35vw,36px)}
-.tabs::-webkit-scrollbar{display:none}nav a{font-size:14px;font-weight:500;gap:8px;white-space:nowrap;height:53px;border-bottom:3px solid transparent;text-decoration:none;color:#60666e}
-nav a:hover,nav [aria-current]{color:var(--ink)}nav [aria-current]{border-color:var(--fire);font-weight:600}nav [aria-current] svg{color:#ed5a1f}
-.hero{margin:27px 0 29px;position:relative;isolation:isolate;background:linear-gradient(110deg,#191c20 27%,#262b30);color:white;border-radius:18px;overflow:hidden;padding:32px 40px 33px;min-height:241px}
-.hero:before{content:'';position:absolute;inset:0;background-image:linear-gradient(#fff1 1px,transparent 1px),linear-gradient(90deg,#fff1 1px,transparent 1px);background-size:25px 25px;mask-image:linear-gradient(90deg,transparent 20%,#000 87%);opacity:.53;z-index:-2}
-.hero .art{position:absolute;height:100%;right:2%;top:0;width:44%;z-index:-1}
-.eyebrow,.thead,.meta,footer,.code{font:500 11px var(--mono);letter-spacing:1px;text-transform:uppercase}
-.eyebrow{color:#ff8954;display:flex;align-items:center;gap:9px;letter-spacing:1.6px}
-.eyebrow:before{content:'';width:21px;height:2px;background:var(--fire)}
-h1,h2,p{margin:0}h1{font:600 49px/1.12 var(--head);letter-spacing:-2.1px;margin:10px 0 6px}
-.hero p{color:#c2c7cc;line-height:1.5;max-width:58%;font-size:14px}
-.stats{display:flex;margin-top:29px;align-items:center}
-.stats>div{padding:0 32px;border-left:1px solid #ffffff29}.stats>div:first-child{padding-left:0;border:0}
-.stats small{display:block;color:#bec4c9;font-size:12px;margin-bottom:5px}
-.stats strong{font:600 26px/1.18 var(--head);letter-spacing:-.8px;font-variant-numeric:tabular-nums}
-.stats>div:first-child strong{color:#ff905e}
-.track{height:4px;background:#ffffff25;width:106px;border-radius:6px;display:inline-block;margin-left:12px;vertical-align:middle}
-.track b{display:block;background:var(--fire);height:100%;border-radius:inherit}
-.heading{margin-bottom:16px;flex-wrap:wrap}
-h2{font:700 24px var(--head);letter-spacing:-.9px}
-.count{background:#e7e9e6;color:#575e62;font:500 12px var(--mono);padding:3px 8px;border-radius:6px;margin-left:9px}
-.filters{gap:2px;border-radius:9px;padding:3px;background:#e9ebe8}
-.filters button{padding:8px 14px;border-radius:7px;font-size:12px;font-weight:500;color:#5d6467}
-.filters [aria-pressed=true]{background:white;color:var(--ink);box-shadow:0 1px 3px #0002;font-weight:600}
-select{font-size:13px;font-weight:500;min-height:37px;max-width:100%;padding:0 30px 0 12px;appearance:none;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14'%3E%3Cpath d='M2 5l5 5 5-5' stroke='%23333' stroke-width='1.6' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center}
-.table{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 1px 3px #00000004}
-.row,.thead{display:grid;grid-template-columns:24px minmax(260px,1fr) 13% 12% 12% 16% 30px;align-items:center;gap:14px;padding:0 22px}
-.thead{height:41px;background:#f1f3f0;color:#62696b;font-size:10.5px}
-.thead button{font:inherit;letter-spacing:inherit;text-transform:inherit;justify-content:flex-start;gap:4px}
-.thead button:nth-of-type(2){justify-content:flex-end}
-.row{min-height:82px;border-top:1px solid #e8eae7;padding-block:14px}.row:hover{background:#fcfcfa}
-.maincell{gap:13px;min-width:0;overflow-wrap:anywhere}
-.icon{justify-content:center;background:#f4f5f3;border:1px solid #eaebe8;border-radius:10px;width:45px;height:45px;flex:none;color:#40464b}
-.name{justify-content:start;text-align:left;display:block;font-size:14px;font-weight:600;letter-spacing:-.2px;line-height:1.4;max-width:100%;overflow-wrap:anywhere}
-.name:hover,.link:hover{color:var(--orange);text-decoration:underline}
-.detail,.kind,.notice,.empty,.loc{font-size:12px;line-height:1.5;color:var(--dim)}.detail{margin-top:3px}.kind{font-size:13px;overflow-wrap:anywhere}
-.badge{border-radius:20px;gap:6px;font-size:11.5px;font-weight:500;padding:5px 10px;background:#fff0e6;color:#a8410c;width:max-content}
-.badge:before{content:'';background:#f47635;width:6px;height:6px;border-radius:100%}
-.owned,.included{background:#e8f5ee;color:#216349}.owned:before,.included:before{background:#3f966a}
-.optional{background:#f0f1f4;color:#5f6570}.optional:before{background:#959ca8}
-.money{font:500 14px var(--mono);letter-spacing:-.5px;text-align:right}
-.link{justify-self:end;gap:6px;font-size:13px;font-weight:500;overflow-wrap:anywhere;text-align:right}.link svg{color:#8b8f91}
-.pencil{height:32px;width:32px;border-radius:7px;color:#7d8286}
-.check{appearance:none;display:block;width:18px;height:18px;border:1.5px solid #bbbfc2;border-radius:5px;margin:0;background:white}
-.check:hover{border-color:#e05d23}.check:checked{background:#277457 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' d='M3.5 8l3 3.2L13 5' stroke='white' stroke-width='1.8'/%3E%3C/svg%3E") center/16px;border-color:#277457}
-.check:disabled{opacity:.6;cursor:default}
-.notice{margin:0 0 15px;padding:12px 16px;border-left:3px solid #f6763d;background:#fff3e9;color:#6e432e;border-radius:3px 8px 8px 3px}
-.empty{text-align:center;padding:45px 14px}.empty button{margin:15px auto 0}
-footer{padding:19px 0 35px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;letter-spacing:.3px;color:var(--dim);font-size:10.5px}
-dialog{border:0;border-radius:18px;padding:25px;width:min(460px,94vw);color:var(--ink);box-shadow:0 20px 70px #0003}
-dialog::backdrop{background:#0d131966;backdrop-filter:blur(3px)}
-form{display:grid;gap:13px}label{display:grid;gap:6px;font-size:12px;font-weight:600;min-width:0}
-form .flex{align-items:end;gap:12px}form .flex>label{flex:1}
-dialog input,dialog select{width:100%;font-weight:400;font-size:14px}
-dialog .actions{justify-content:flex-end;margin-top:5px;flex-wrap:wrap}
-dialog .loc{margin-bottom:12px}.danger{color:#b6351c;margin-right:auto}
-[hidden]{display:none!important}
-@media(max-width:980px){
- .row,.thead{grid-template-columns:20px minmax(230px,1fr) 13% 14% 17% 30px;padding-inline:16px;gap:10px}
- .kind{display:none}.stats>div{padding:0 17px}.track{display:none}.hero .art{right:-2%}.tabs{gap:24px}.hero{padding-inline:28px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.frame{max-width:1180px;width:92%;margin:auto}
+header{background:white;border-bottom:1px solid var(--edge)}
+a{color:inherit;text-underline-offset:3px}button,input{font:inherit;color:inherit}button,summary{cursor:pointer}a,button,summary{touch-action:manipulation}button{border:0;background:none}svg{flex-shrink:0;vertical-align:middle}
+:focus-visible{outline:3px solid #e1531b;outline-offset:3px}
+.mast,.brand,.search,.favorites,#browse,#nav,#nav a,.legend,.modes,.modes a,.sectionTitle,.item,.cta,.priceBlock,.reason,.meta,.status,.footnote,footer{display:flex;align-items:center}
+.mast{gap:16px;min-height:82px}.brand,.favorites,#nav a,.modes a,.cta{text-decoration:none}
+.brand{font:700 26px var(--title);letter-spacing:-1.2px;gap:10px;margin-right:auto}.brand svg{width:42px;height:42px}
+.search,#browse,.favorites{border:1px solid var(--edge);border-radius:12px;padding:0 14px;gap:9px;min-height:45px}
+.search{background:var(--paper);color:#5a6570;order:1}.search:focus-within{outline:2px solid #e67137}.search input{background:none;border:0;outline:none;padding:0;width:230px;min-width:0;font-size:16px}
+.favorites{background:#fff4dc;border-color:#f2d396;color:#6f3d03;font-weight:600;font-size:15px}
+.favorites:hover,.favorites[aria-current]{background:#ffe1a3}
+.favorites svg,.legend svg,.reason svg{fill:#ffbc36;stroke:#ab6503}
+#browse{display:none}#nav{justify-content:space-between;gap:14px;flex-wrap:wrap}
+#nav a{font-size:15px;min-height:55px;border-bottom:3px solid transparent;gap:7px;white-space:nowrap;font-weight:500;color:#515c63}
+#nav a:hover,#nav [aria-current]{color:#1b232a}#nav a[aria-current]{font-weight:700;border-color:var(--hot)}#nav a[aria-current] svg{color:#ca4c15}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.15}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(110deg,#141b22,#29343e);margin:25px 0 20px;border-radius:20px;color:white;padding:31px 38px}
+.hero:before{content:'';position:absolute;inset:0;background-image:linear-gradient(#fff1 1px,transparent 1px),linear-gradient(90deg,#fff1 1px,transparent 1px);background-size:24px 24px;mask-image:linear-gradient(to right,transparent 29%,black 95%);z-index:-2}
+.art{width:40%;position:absolute;right:1%;height:96%;top:2%;z-index:-1}
+h1{font:700 clamp(39px,4vw,50px)/1.1 var(--title);letter-spacing:-2px}
+.hero p{color:#e0e6ea;max-width:61%;margin-top:8px;font-size:17px}
+.legend{gap:8px;margin-top:22px;color:#ffdc96;font-size:15px;font-weight:500}
+.legend svg{stroke:#ffbc36}
+.modes{gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.modes a{flex:1 1 120px;min-height:52px;justify-content:center;padding:11px 12px;border:1px solid #d2d8da;background:white;border-radius:12px;text-align:center;line-height:1.3;font-size:15px;font-weight:600}
+.modes a:hover,#browse:hover{background:#eee}.modes a[aria-current]{background:#24303a;color:white;border-color:#24303a;box-shadow:inset 0 -3px var(--hot)}
+#intro:empty,.modes:empty,#more:empty{display:none}
+#intro,.footnote{font-size:15px;color:#425461;background:#eaf0f3;padding:13px 18px;border-radius:12px;line-height:1.55;margin-bottom:20px}
+.sectionTitle{justify-content:space-between;gap:10px;margin:28px 0 15px;flex-wrap:wrap}
+h2{font:700 26px/1.25 var(--title);letter-spacing:-.9px}
+#balance{font-size:15px;color:var(--muted)}#balance strong{color:var(--ink);font-size:21px;letter-spacing:-.65px;margin-left:6px}
+.results,.group{overflow:hidden;border:1px solid var(--edge);border-radius:16px;background:white}
+.item{padding:20px 23px;gap:19px;border-bottom:1px solid #e4e8e9;position:relative}
+.item:last-child{border:0}.starred{background:linear-gradient(100deg,#fffaeb,#fffefa 67%);box-shadow:inset 4px 0 #f1aa24}
+.tile{display:grid;place-items:center;width:50px;height:50px;flex-shrink:0;border-radius:13px;color:#414e58;border:1px solid #dee4e5;background:#f4f7f8}
+.starred .tile{background:#fff2c9;border-color:#f4da90;color:#8a510a}
+.copy{flex:1;min-width:0;overflow-wrap:anywhere}
+.reason,.meta,.status{gap:6px;color:#805000;font-size:13px;font-weight:600;line-height:1.4;margin-bottom:5px}
+.meta{color:#56636e}
+h3{font-size:18px;font-weight:650;letter-spacing:-.45px;line-height:1.3}
+.copy p{font-size:15px;line-height:1.52;color:#525f68;margin-top:4px;max-width:680px}
+.copy a{display:inline-block;font-size:14px;color:#85420c;margin-top:6px;font-weight:600}
+.priceBlock{flex-direction:column;align-items:flex-end;gap:4px;text-align:right;width:165px}
+.priceBlock strong{letter-spacing:-.5px;font-variant-numeric:tabular-nums;font-size:18px;font-weight:650}
+.priceBlock small{font-size:12px;color:#616d76;line-height:1.4}
+.priceBlock small.current{color:#13714d;font-weight:600}
+#freshness a{color:inherit}
+.cta{font-weight:600;min-height:46px;font-size:14px;padding:10px 13px;gap:8px;background:#fff;border-radius:10px;border:1px solid #cbd3d7;width:189px;justify-content:space-between;line-height:1.35}
+.cta:hover{border-color:#7c8c97;background:#f1f5f6}.cta svg{color:#62717a}.starred .cta{background:#27333d;color:white;border-color:#27333d}.starred .cta:hover{background:#3d4a55}.starred .cta svg{color:#ffce79}
+.status{color:#55636d;background:#edf1f3;padding:7px 11px;border-radius:8px;margin:0}
+.group summary,#how summary{padding:18px 22px;font-weight:600}
+.group summary{background:white}.group[open] summary{border-bottom:1px solid var(--edge)}
+#more .group{margin-top:15px}
+#how{margin:22px 0 0;border:1px solid var(--edge);font-size:14px;border-radius:14px;color:#47545d}
+#how p{margin:0 22px 15px;max-width:870px}
+footer{justify-content:space-between;font-size:13px;gap:10px;color:#606b73;padding:22px 0 45px}
+.empty{padding:26px;color:var(--muted)}.empty button{color:#853e19;text-decoration:underline}
+@media(max-width:1120px){
+ #nav a{font-size:14px}#nav a svg{display:none}
+ .tile{width:42px;height:42px}.item{padding:17px;gap:14px}.cta{width:165px}.priceBlock{width:145px}
 }
-@media(max-width:760px){
- .wrap{width:94%}.brand{font-size:21px}.brand svg{width:32px;height:32px}.top{height:66px}.tools{gap:7px}
- .search{display:none}.tabs{gap:21px}.tabs a{height:47px;font-size:13px}
- .hero{margin:16px 0 20px;border-radius:13px;padding:21px 19px;min-height:auto}
- h1{font-size:36px;letter-spacing:-1.5px}.hero .art{top:-5px;right:-8%;height:155px;width:57%}
- .hero p{font-size:12px;max-width:56%;min-height:36px}.eyebrow{font-size:10px}
- .stats{margin-top:21px;gap:0;justify-content:space-between;padding-top:14px;border-top:1px solid #ffffff28}
- .stats>div{border:0;padding:0}.stats small{font-size:11px}.stats strong{font-size:clamp(15px,4.6vw,22px);letter-spacing:-.6px}
- .heading{margin-bottom:12px;gap:11px}.heading h2{font-size:21px}.heading .actions{flex-wrap:wrap;gap:9px;justify-content:space-between;width:100%}
- .filters{flex:1;max-width:390px}.filters button{flex:1;padding:8px 5px;white-space:nowrap}
- .thead{display:none}.row{grid-template-columns:19px 1fr auto 27px;gap:9px 10px;padding:14px 12px}
- .row:first-of-type{border-top:0}.maincell{grid-column:2/4;gap:9px}.maincell .icon{display:none}
- .check{grid-area:1 / 1;align-self:start;margin-top:2px}.badge{grid-area:2 / 2;align-self:center;font-size:11px}.money{grid-area:2 / 3;font-size:13px}
- .link{grid-area:3 / 2 / 4 / 5;justify-self:start;font-size:12px;color:#a54116}
- .pencil{grid-area:1 / 4;align-self:start}.mobsearch{display:flex!important}.heading .mobsearch input[type=search]{width:95px;min-height:32px}.mobsearch{min-height:34px}
- footer{font-size:10px;line-height:1.6}.name{font-size:14px}
+@media(max-width:880px){
+ .brand{font-size:23px}.brand svg{width:36px}.mast{flex-wrap:wrap;gap:10px;padding:13px 0}
+ .search{order:3;flex:1 1 52%}.search input{width:100%}
+ #browse{display:flex;font-weight:600;justify-content:center;order:2}
+ #nav{display:none}#nav.open{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:0 0 14px}
+ #nav.open a{justify-content:center;min-height:44px;border-radius:10px;background:#f3f5f6;border:1px solid transparent}
+ #nav.open a[aria-current]{border-color:#d46a32;background:#fff0e5}#nav.open a svg{display:block}
+ .item{display:grid;grid-template-columns:45px minmax(0,1fr) minmax(140px,174px);gap:10px 13px}.tile{grid-row:1/3;align-self:start}
+ .copy{grid-row:1/3}.priceBlock{grid-column:3;width:auto;align-items:flex-start;text-align:left;gap:1px}
+ .cta{width:100%;grid-column:3}.status{grid-column:3;justify-self:end}
+ .hero{padding:24px 27px}.hero p{font-size:16px}
+ .modes{gap:7px}.modes a{font-size:14px;padding-inline:8px}.legend{font-size:14px}
 }
-@media(max-width:520px){.tools .btn{padding-inline:10px;min-height:36px}.hero .art{right:-12%;width:64%}h1{font-size:31px}.heading .actions select{width:100%}.filters{max-width:none}.hero p{max-width:59%}.tools .label{display:none}.wrap{width:92%}.stats{flex-wrap:wrap;gap:8px}.row{grid-template-columns:18px 1fr auto 24px;gap:9px}.brand{gap:5px}.detail{font-size:11.5px}}
-@media(max-width:355px){.hero .art{opacity:.4}.search.mobsearch{width:100%}h1{font-size:27px}.brand{font-size:18px}}
+@media(max-width:650px){
+ .brand{margin-right:auto;font-size:21px;gap:5px;letter-spacing:-.9px}.brand svg{width:32px;height:35px}
+ .mast{display:grid;grid-template-columns:auto 1fr;gap:12px 9px}
+ .brand{grid-column:1/2;white-space:nowrap}.favorites{grid-column:2;justify-self:end;padding:0 10px;font-size:14px;min-height:42px;gap:5px}
+ .search{grid-column:1/3;grid-row:2;padding-left:11px;margin-left:121px;min-width:0}
+ #browse{grid-row:2;grid-column:1/3;width:111px;justify-self:start;font-size:14px;padding:0 8px;gap:7px}
+ #nav.open{grid-template-columns:repeat(3,minmax(0,1fr))}#nav.open a{font-size:13px;gap:5px;flex-direction:column;padding:9px 0;white-space:normal;text-align:center}
+ .hero{padding:22px 17px 16px;margin:14px 0;border-radius:16px}
+ h1{font-size:clamp(26px,7.6vw,35px);letter-spacing:-1.1px;max-width:64%}
+ .art{top:2px;width:58%;height:109px;right:-10%}
+ .hero p{font-size:14px;line-height:1.45;max-width:61%;min-height:42px}
+ .legend{gap:6px;font-size:13px;margin-top:14px;border-top:1px solid #ffffff29;padding-top:13px}
+ .modes{display:grid;grid-template-columns:repeat(2,1fr);gap:7px;margin-bottom:14px}.modes a{min-height:48px;padding:7px;font-size:14px}
+ .modes:has(a:nth-child(3):last-child){grid-template-columns:repeat(3,1fr)}
+ .modes a:only-child{grid-column:1/-1}
+ .sectionTitle{margin:20px 0 10px;gap:6px}
+ h2{font-size:22px;letter-spacing:-.55px}
+ #balance{font-size:13px}#balance strong{font-size:17px}
+ .item{grid-template-columns:minmax(0,1fr) minmax(0,1.13fr);gap:13px 6px;padding:17px 15px}
+ .copy{grid-column:1/3;grid-row:auto}.tile{display:none}
+ .priceBlock{grid-column:1;align-items:flex-start;text-align:left}.priceBlock strong{font-size:17px}
+ .cta{grid-column:2;padding:9px 10px;font-size:14px;min-height:46px}
+ .item:not(:has(.priceBlock)) .cta,.status{grid-column:1/3;justify-self:start;width:auto;min-width:0}
+ .copy p{font-size:15px}.reason{font-size:13px}h3{font-size:18px}
+ #intro,.footnote{padding:12px 14px;font-size:14px;margin-bottom:15px}
+ #how summary,.group summary{padding:14px 15px}#how p{margin-inline:15px}
+ footer{display:block;font-size:12px}footer span{display:block;margin-bottom:6px}
+}
+@media(max-width:370px){.favorites{font-size:13px;padding:0 7px}.brand{font-size:19px}.brand svg{width:28px}.legend{font-size:12px}.modes a{font-size:13px}.cta{font-size:13px}.hero p{font-size:13px}.art{height:95px}.mast{gap:9px 5px}.frame{width:94%}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<div class="top">
-<a class="brand" href="#gaming" aria-label="Jack’s Lab home"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="13" fill="#ff7139"/><ellipse cx="21" cy="21" rx="21" ry="7" transform="rotate(-35 21 21)" fill="none" stroke="#1b2026" stroke-width="2.3"/><path d="M8 21a13 13 0 0 1 23-8l-15 7" fill="#ff7139"/><circle cx="30" cy="6" r="2.2" fill="#1b2026"/></svg>Jack’s Lab</a>
-<div class="tools">
-<label class="search"><i data-icon="search"></i><input type="search" aria-label="Search this list" placeholder="Search this list"><kbd>/</kbd></label>
-<button class="btn" id="backup" title="Export or restore your lists" aria-label="Export or restore your lists"><i data-icon="download"></i><span class="label">Export</span></button>
-<button class="btn primary" id="add"><i data-icon="plus"></i>Add item</button>
-</div></div>
-<nav class="tabs" aria-label="Equipment lists"></nav>
-</div></header>
-<main class="wrap">
-<section class="hero" aria-labelledby="title">
-<div id="art"></div><div class="eyebrow" id="number"></div>
-<h1 id="title"></h1><p id="desc"></p><div class="stats" id="stats" aria-live="polite"></div>
+<header>
+<div class="frame mast">
+<a class="brand" href="#gaming" aria-label="Jack’s Wishlist home"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="13" fill="#ff7139"/><ellipse cx="21" cy="21" rx="21" ry="7" transform="rotate(-35 21 21)" fill="none" stroke="#1b2026" stroke-width="2.3"/><path d="M8 21a13 13 0 0 1 23-8l-15 7" fill="#ff7139"/><circle cx="30" cy="6" r="2.2" fill="#1b2026"/></svg>Jack’s Wishlist</a>
+<a class="favorites" href="#favorites"><i data-icon="star"></i>Top picks</a>
+<label class="search"><i data-icon="search"></i><input type="search" id="search" placeholder="Search all lists" aria-label="Search all lists" autocomplete="off"></label>
+<button id="browse" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i>All lists</button>
+</div>
+<nav class="frame" id="nav" aria-label="Browse wishlists"></nav>
+</header>
+<main class="frame">
+<section class="hero" id="hero">
+<div id="visual"></div>
+<h1 id="title">Jack’s Wishlist</h1>
+<p id="description">Loading the lists…</p>
+<div class="legend"><i data-icon="star"></i>Starred items are the ones I want most.</div>
 </section>
-<div class="heading">
-<div class="flex"><h2 id="listtitle">Parts list</h2><span class="count" id="count"></span></div>
-<label class="search mobsearch" style="display:none"><i data-icon="search"></i><input type="search" aria-label="Filter this list" placeholder="Search"></label>
-<div class="actions">
-<select id="config" aria-label="Choose a configuration"></select>
-<div class="filters" role="group" aria-label="Show items by status"></div>
-</div></div>
-<p class="notice" id="note" hidden></p>
-<section class="table" aria-label="Items">
-<div class="thead"><span></span><button id="byName">Item</button><span class="kind">Category</span><span>Status</span><button id="byPrice">Price</button><span style="text-align:right">Source</span><span></span></div>
-<div id="rows"></div></section>
-<footer><span>USD · Prices checked Dec 17, 2026 · Before tax &amp; shipping</span><span id="storage">Changes saved in this browser only</span></footer>
+<nav class="modes" id="modes" aria-label="Choose a list or configuration"></nav>
+<div id="intro"></div>
+<div class="sectionTitle"><h2 id="section"></h2><span id="balance"></span></div>
+<div class="results" id="results"></div>
+<div id="more"></div>
+<details id="how"><summary>How prices and totals work</summary>
+<p>Prices are in US dollars before shipping and tax. The site checks supported stores every six hours. A timestamp shows when a store returned a price. If a check fails, the page labels the saved price as an estimate. Confirm the exact model, stock and final price at checkout.</p>
+<p>Build totals only include parts marked for that build. Items I own, bundled extras and optional alternatives are excluded. DIY costs are planning estimates. For used books, compare the price with shipping because individual copies sell quickly.</p>
+</details>
+<noscript>This page needs JavaScript to show the lists.</noscript>
 </main>
-<dialog id="editor" aria-labelledby="editTitle">
-<div class="heading"><h2 id="editTitle">Add item</h2><button class="pencil close" aria-label="Close"><i data-icon="x"></i></button></div>
-<p class="loc" id="where"></p>
-<form id="form">
-<label>Item name<input required name="name" maxlength="95" pattern=".*\S.*" placeholder="e.g. USB microscope"></label>
-<div class="flex"><label>Price (USD)<input name="price" type="number" step="0.01" min="0" max="9999999" required placeholder="0.00"></label><label>Status<select name="st"><option value="buy">To buy</option><option value="owned">Owned</option><option value="optional">Optional</option><option value="included">Included / Free</option></select></label></div>
-<label>Category<input name="kind" maxlength="22" placeholder="Accessories"></label>
-<label>Notes<input name="note" maxlength="235" placeholder="Size, model or compatibility"></label>
-<label>Store<input name="shop" maxlength="40" placeholder="Store name"></label>
-<label>Product link<input type="url" name="url" pattern="https?://.+" placeholder="https://…" maxlength="2000"></label>
-<div class="actions"><button type="button" class="danger" id="remove">Remove</button><button type="button" class="btn close">Cancel</button><button class="btn primary">Save item</button></div>
-</form></dialog>
-<dialog id="files" aria-labelledby="filetitle">
-<div class="heading"><h2 id="filetitle">Your lists</h2><button class="pencil close" aria-label="Close"><i data-icon="x"></i></button></div>
-<p class="loc">Edits stay in this browser. Download a backup of all lists to move your changes to another device. Restoring replaces your local changes.</p>
-<p class="loc">Listed prices are snapshots. Some offers depend on store or seller. Owned, included and optional items stay out of the remaining cost. Project prices are estimates.</p>
-<div class="actions"><button class="btn danger" id="reset">Reset</button><button class="btn" id="restore">Restore</button><button class="btn primary" id="download">Download backup</button></div>
-<input id="upload" type="file" accept=".json" hidden>
-</dialog>
-<noscript>Enable JavaScript to browse and update the shopping lists.</noscript>
+<footer class="frame"><span>Jack’s Wishlist</span><span id="freshness"></span></footer>
 <script>
 'use strict';
-// Public catalog. IDs stay stable so browser changes survive future price updates.
-const catalog = [
-{"id":"case","group":"gaming","kind":"Case","name":"Antec FLUX Pro","note":"Black walnut · Full tower · Six PWM fans included","shop":"Newegg","url":"https://www.newegg.com/antec-e-atx-full-tower-case-steel-plastic-glass-wood-black-flux-pro/p/N82E16811129320?item=N82E16811129320","price":149.99,"st":"buy"},
-{"id":"cpu","group":"gaming","kind":"Processor","name":"AMD Ryzen 7 9800X3D","note":"8 cores · AM5 · 96 MB L3","shop":"B&H Photo","url":"https://www.bhphotovideo.com/c/product/1859346-REG/amd_100_100001084wof_ryzen_7_9800x3d_am5.html","price":417,"st":"buy"},
-{"id":"board","group":"gaming","kind":"Motherboard","name":"MSI MAG B850 Tomahawk Max WiFi","note":"ATX · AM5 · Wi-Fi 7","shop":"Best Buy","url":"https://www.bestbuy.com/product/msi-mag-b850-tomahawk-max-wifi-socket-am5-amd-b850-atx-ddr5-wi-fi-7-motherboard-black/J3P7TX6GR8/sku/6616918","price":229.99,"st":"buy"},
-{"id":"ram","group":"gaming","kind":"Memory","name":"G.Skill Flare X5 32 GB","note":"2 × 16 GB · DDR5-6000 CL30 · AMD EXPO","shop":"Best Buy","url":"https://www.bestbuy.com/product/g-skill-flare-x5-32gb-2-x-16gb-288-pin-pc-ram-ddr5-6000-pc5-48000-desktop-memory-model-f5-6000j3038f16gx2-fx5-black/J36V4SLR46/sku/11244596","price":604.99,"st":"buy"},
-{"id":"cool","group":"gaming","kind":"CPU cooler","name":"Thermalright Phantom Spirit 120 SE","note":"Dual tower · Non-RGB air cooling","shop":"Micro Center","url":"https://www.microcenter.com/product/704464/thermalright-phantom-spirit-120-se-cpu-air-cooler","price":54.99,"st":"buy"},
-{"id":"ssd","group":"gaming","kind":"Storage","name":"WD Black SN850X 2 TB","note":"Second NVMe drive · PCIe 4.0","shop":"Newegg","url":"https://www.newegg.com/western-digital-2tb-black-sn850x-nvme/p/N82E16820250247?item=9SIC89BMAF5382","price":403.71,"st":"buy"},
-{"id":"oled","group":"gaming","kind":"Monitor","name":"AOC Q27G41ZDF","note":"27″ QD-OLED · 1440p · 240 Hz","shop":"Best Buy","url":"https://www.bestbuy.com/product/aoc-27-qd-oled-qhd-240hz-g-sync-compatible-003ms-gaming-monitor-black/JX9GSKP9H6","price":299.99,"st":"buy"},
-{"id":"gpu","group":"gaming","kind":"Graphics","name":"PNY GeForce RTX 5070","note":"12 GB · Reuse existing card · Verify exact model","shop":"Micro Center","url":"https://www.microcenter.com/product/690478/pny-nvidia-geforce-rtx-5070-overclocked-triple-fan-12gb-gddr7-pcie-50-graphics-card","price":629.99,"st":"owned"},
-{"id":"psu","group":"gaming","kind":"Power","name":"Corsair RM850e","note":"850 W · Verify the label and original cables","shop":"Best Buy","url":"https://www.bestbuy.com/product/corsair-rm850e-cybenetics-platinum-fully-modular-atx-3-1-and-pcie-5-1-power-supply-with-thermalprotect-12v-2x6-cable-black/J39TSC9R3H/sku/6683949","price":139.99,"st":"owned"},
-{"id":"boot","group":"gaming","kind":"Storage","name":"WD Black SN770 1 TB","note":"Existing NVMe boot drive","shop":"Tech Network","url":"https://www.technetworksupply.com/products/western-digital-wds100t3x0e-wd-black-sn770-nvme-ssd-internal-storage-1tb-m-2-2280-pcie-gen-4-5-year-warranty?variant=42142970773700","price":238.5,"st":"owned"},
-{"id":"archive","group":"gaming","kind":"Storage","name":"WD Blue 4 TB","note":"WD40EZAZ · Check drive health before reuse","shop":"Newegg","url":"https://www.newegg.com/wd40ezaz-14tb/p/1Z4-0002-01CG2?item=9SIC8MAMC81177","price":229.99,"st":"owned"},
-{"id":"second","group":"gaming","kind":"Monitor","name":"Existing secondary display","note":"Reuse current monitor · Link shows a replacement","shop":"Central","url":"https://www.centralcomputer.com/dell-p2425h-24in-class-full-hd-led-monitor1920x1080-ips-panel-250-nit-5ms-100hz-hdmi-vga-dp-usb-black-silver.html","price":179.99,"st":"owned"},
-{"id":"fan","group":"gaming","kind":"Fans","name":"Antec PWM fan set","note":"Six fans supplied with the FLUX Pro","shop":"Newegg","url":"https://www.newegg.com/antec-e-atx-full-tower-case-steel-plastic-glass-wood-black-flux-pro/p/N82E16811129320","price":0,"st":"included"},
-{"id":"win","group":"gaming","kind":"Software","name":"Windows 11 Home","note":"Check license transfer before buying a new key","shop":"Best Buy","url":"https://www.bestbuy.com/product/microsoft-windows-11-home-usb-flash-drive-physical-english/J3ZKK5V4QQ/sku/6499300","price":139.99,"st":"optional"},
-{"id":"lcd","group":"gaming","kind":"Display","name":"Lian Li 8.8″ Universal Screen","note":"Internal GIF display · Check mounting space first","shop":"Micro Center","url":"https://www.microcenter.com/product/699800/lian-li-88-universal-screen-black","price":84.99,"st":"optional"},
-{"id":"aio","group":"gaming","kind":"CPU cooler","name":"Arctic Liquid Freezer III Pro 360","note":"Black · Liquid alternative to the air cooler","shop":"Micro Center","url":"https://www.microcenter.com/product/695239/arctic-liquid-freezer-iii-pro-360mm-all-in-one-liquid-cpu-cooling-kit-black","price":119.99,"st":"optional"},
-{"id":"bundle","group":"bundle","kind":"Bundle","name":"Ryzen 7 9800X3D bundle","note":"ASUS TUF B850E WiFi + Flare X5 32 GB DDR5-6000 CL36 · In store only","shop":"Micro Center","url":"https://www.microcenter.com/site/content/bundle-and-save.aspx","price":749.99,"st":"buy"},
-{"id":"rCPU","group":"starter","kind":"Processor","name":"AMD Ryzen 9 9950X","note":"16 cores · AM5","shop":"Central","url":"https://www.centralcomputer.com/amd-ryzen-9-9950x-desktop-processor-without-cooler-16-cores-32-threads-4-3ghz-base-clock-5-7ghz-max-turbo-170w-tdp-amd-radeon.html","price":619.99,"st":"buy"},
-{"id":"rBoard","group":"starter","kind":"Motherboard","name":"ASUS ProArt X870E-Creator WiFi","note":"ATX · AM5 · Wired networking","shop":"Micro Center","url":"https://www.microcenter.com/product/684482/asus-x870e-creator-proart-wifi-amd-am5-atx-motherboard","price":539.99,"st":"buy"},
-{"id":"rRam","group":"starter","kind":"Memory","name":"G.Skill Flare X5 64 GB","note":"2 × 32 GB DDR5-6000 · Check board memory list","shop":"Micro Center","url":"https://www.microcenter.com/product/668981/gskill-flare-x5-series-64gb-(2-x-32gb)-ddr5-6000-pc5-48000-cl30-dual-channel-desktop-memory-kit-f5-6000j3040g32gx2-fx5-black","price":1299.99,"st":"buy"},
-{"id":"rGpu","group":"starter","kind":"Graphics","name":"PNY GeForce RTX 5060 Ti","note":"16 GB GDDR7","shop":"B&H Photo","url":"https://www.bhphotovideo.com/c/product/1892222-REG/pny_vcg5060t16dfxpb1_o_nvidia_geforce_rtx_5060.html","price":799.99,"st":"buy"},
-{"id":"rDisk","group":"starter","kind":"Storage","name":"WD Black SN850X 4 TB","note":"NVMe · OS and working data","shop":"Micro Center","url":"https://www.microcenter.com/product/682896/wd-black-sn850x-4tb-112l-bics5-tlc-nand-flash-pcie-gen-4-x4-nvme-m2-internal-ssd","price":499.99,"st":"buy"},
-{"id":"rHDD","group":"starter","kind":"Storage","name":"Seagate IronWolf 8 TB","note":"SATA · Archive drive","shop":"Micro Center","url":"https://www.microcenter.com/product/690299/seagate-ironwolf-8tb-7200-rpm-sata-iii-6gb-s-35-internal-nas-cmr-hard-drive","price":249.99,"st":"buy"},
-{"id":"rPsu","group":"starter","kind":"Power","name":"Corsair RM850e","note":"850 W · Separate unit for this build","shop":"Best Buy","url":"https://www.bestbuy.com/product/corsair-rm850e-cybenetics-platinum-fully-modular-atx-3-1-and-pcie-5-1-power-supply-with-thermalprotect-12v-2x6-cable-black/J39TSC9R3H/sku/6683949","price":139.99,"st":"buy"},
-{"id":"rCool","group":"starter","kind":"CPU cooler","name":"Noctua NH-D15 G2","note":"Dual tower · AM5","shop":"Micro Center","url":"https://www.microcenter.com/product/704395/noctua-nh-d15-g2-dual-tower-cpu-cooler","price":169.99,"st":"buy"},
-{"id":"rCase","group":"starter","kind":"Case","name":"Antec FLUX Pro","note":"Separate research tower · Six included fans","shop":"Newegg","url":"https://www.newegg.com/antec-e-atx-full-tower-case-steel-plastic-glass-wood-black-flux-pro/p/N82E16811129320?item=N82E16811129320","price":149.99,"st":"buy"},
-{"id":"aCpu","group":"advanced","kind":"Processor","name":"AMD Ryzen Threadripper 9970X","note":"32 cores · sTR5","shop":"B&H Photo","url":"https://www.bhphotovideo.com/c/product/1906630-REG/amd_100_100001594wof_ryzen_threadripper_9970x_4_0.html","price":2403.99,"st":"buy"},
-{"id":"aBoard","group":"advanced","kind":"Motherboard","name":"ASUS Pro WS TRX50-SAGE WiFi","note":"CEB · Check BIOS support before assembly","shop":"B&H Photo","url":"https://www.bhphotovideo.com/c/product/1798225-REG/asus_prowstrx50_sagewifi_pro_ws_trx50_sage_wifi.html","price":879.99,"st":"buy"},
-{"id":"aMem","group":"advanced","kind":"Memory","name":"G.Skill T5 Neo 128 GB","note":"4 × 32 GB ECC RDIMM · Verify QVL and pricing","shop":"Newegg","url":"https://www.newegg.com/g-skill-128gb-4-x-32gb-/p/N82E16820374766?item=N82E16820374766","price":6099,"st":"buy"},
-{"id":"aGpu","group":"advanced","kind":"Graphics","name":"PNY GeForce RTX 5090 OC","note":"32 GB · Confirm availability and seller warranty","shop":"Avendor","url":"https://www.avendor.com/products/pny-geforce-rtx-5090-32gb-overclocked-triple-fan-graphics-card?variant=67738410320105","price":3923.99,"st":"buy"},
-{"id":"aDisk","group":"advanced","kind":"Storage","name":"WD Black SN850X 2 TB","note":"Operating system","shop":"Newegg","url":"https://www.newegg.com/western-digital-2tb-black-sn850x-nvme/p/N82E16820250247?item=9SIC89BMAF5382","price":403.71,"st":"buy"},
-{"id":"aDisk2","group":"advanced","kind":"Storage","name":"WD Black SN850X 4 TB","note":"Working data and simulations","shop":"Micro Center","url":"https://www.microcenter.com/product/682896/wd-black-sn850x-4tb-112l-bics5-tlc-nand-flash-pcie-gen-4-x4-nvme-m2-internal-ssd","price":499.99,"st":"buy"},
-{"id":"aHDD","group":"advanced","kind":"Storage","name":"Seagate Exos X24 16 TB","note":"SATA · Archive drive","shop":"B&H Photo","url":"https://www.bhphotovideo.com/c/product/1868414-REG/seagate_st16000nm002h_16tb_exos_x24_7200.html","price":749.99,"st":"buy"},
-{"id":"aPsu","group":"advanced","kind":"Power","name":"Corsair HX1500i","note":"1,500 W · ATX 3.1","shop":"Micro Center","url":"https://www.microcenter.com/product/692509/corsair-hxi-series-hx1500i-1500-watt-80-plus-platinum-atx-fully-modular-power-supply-atx-31-compatible","price":389.99,"st":"buy"},
-{"id":"hCpu","group":"hpc","kind":"Processor","name":"AMD Threadripper PRO 9985WX","note":"64 cores · sTR5","shop":"B&H Photo","url":"https://www.bhphotovideo.com/c/product/1906625-REG/amd_100_100000722wof_ryzen_threadripper_pro_9985wx.html","price":7670,"st":"buy"},
-{"id":"hBoard","group":"hpc","kind":"Motherboard","name":"ASUS Pro WS WRX90E-SAGE SE","note":"EEB · Verify firmware and mounting","shop":"B&H Photo","url":"https://www.bhphotovideo.com/c/product/1800235-REG/asus_pro_ws_wrx90e_sage_se.html","price":1365.99,"st":"buy"},
-{"id":"hRam","group":"hpc","kind":"Memory","name":"V-Color WRX90 256 GB","note":"8 × 32 GB ECC RDIMM · Check memory support","shop":"Newegg","url":"https://www.newegg.com/v-color-wrx90-oc-r-dimm-256gb-ddr5-6000-cas-latency-cl32-memory/p/2SJ-004R-00050?item=9SIAMCMK9U6420","price":11359.99,"st":"buy"},
-{"id":"hGpu1","group":"hpc","kind":"Graphics","name":"PNY GeForce RTX 5090 OC · 01","note":"32 GB · Check slot spacing, thermals and power","shop":"Avendor","url":"https://www.avendor.com/products/pny-geforce-rtx-5090-32gb-overclocked-triple-fan-graphics-card?variant=67738410320105","price":3923.99,"st":"buy"},
-{"id":"hGpu2","group":"hpc","kind":"Graphics","name":"PNY GeForce RTX 5090 OC · 02","note":"32 GB · Requires multi-GPU software","shop":"Avendor","url":"https://www.avendor.com/products/pny-geforce-rtx-5090-32gb-overclocked-triple-fan-graphics-card?variant=67738410320105","price":3923.99,"st":"buy"},
-{"id":"hDisk","group":"hpc","kind":"Storage","name":"WD Black SN850X 8 TB","note":"NVMe · OS and simulation data","shop":"Micro Center","url":"https://www.microcenter.com/product/683439/wd-black-sn850x-8tb-3d-tlc-nand-flash-pcie-gen-4-x4-nvme-m2-2280-internal-ssd","price":749.99,"st":"buy"},
-{"id":"hArchive","group":"hpc","kind":"Storage","name":"Seagate IronWolf Pro 24 TB","note":"SATA · Archive drive","shop":"Best Buy","url":"https://www.bestbuy.com/product/seagate-ironwolf-pro-24tb-nas-internal-hard-drive-with-rescue-data-recovery-services/J37C5H5T2F/sku/10731686","price":1159.99,"st":"buy"},
-{"id":"hPsu","group":"hpc","kind":"Power","name":"ASUS Pro WS 2200 W","note":"Sizing example only · Verify input voltage, circuit and connectors","shop":"Micro Center","url":"https://www.microcenter.com/product/708630/asus-pro-ws-2200-watt-80-plus-platinum-atx-fully-modular-power-supply-atx-31-compatible","price":649.99,"st":"buy"},
-{"id":"bigCool","group":"large","kind":"CPU cooler","name":"Noctua NH-U14S TR5-SP6","note":"Full-coverage sTR5 air cooler · Verify sustained load","shop":"Micro Center","url":"https://www.microcenter.com/product/704456/noctua-nh-u14s-tr5-sp6-cpu-cooler","price":139.99,"st":"buy"},
-{"id":"bigCase","group":"large","kind":"Case","name":"Fractal Design Define 7 XL","note":"Full tower · Verify board, card and cable clearances","shop":"B&H Photo","url":"https://www.bhphotovideo.com/c/product/1561273-REG/fractal_design_fd_c_def7x_03_define_7_xl_full.html","price":254.99,"st":"buy"},
-{"id":"spark1","group":"spark","kind":"Compute","name":"NVIDIA DGX Spark","note":"128 GB unified memory · ARM Linux · AI alternative","shop":"B&H Photo","url":"https://www.bhphotovideo.com/c/product/1938749-REG/pny_nvdgxspark_pb_nvidia_dgx_spark_ai.html","price":7299.99,"st":"buy"},
-{"id":"spark2","group":"spark","kind":"Compute","name":"Second NVIDIA DGX Spark","note":"Additional node · Memory distributed across machines","shop":"B&H Photo","url":"https://www.bhphotovideo.com/c/product/1938749-REG/pny_nvdgxspark_pb_nvidia_dgx_spark_ai.html","price":7299.99,"st":"optional"},
-{"id":"os","group":"linux","kind":"Software","name":"Ubuntu Linux","note":"Download desktop or server installation media","shop":"Ubuntu","url":"https://ubuntu.com/download","price":0,"st":"included"},
-{"id":"scope","group":"electronics","kind":"Scope","name":"Siglent SDS1104X-E","note":"Oscilloscope · Four channels · 100 MHz","shop":"Electronix","url":"https://www.elexp.com/products/01sds1104x-e4-channel-100mhz-siglent-scope?variant=42032242098404","price":499,"st":"buy"},
-{"id":"supply","group":"electronics","kind":"Power","name":"SRA KD3005P bench supply","note":"Adjustable DC · 30 V / 5 A","shop":"Micro Center","url":"https://www.microcenter.com/product/451162/sra-soldering-products-kd3005p-programmable-precision-variable-adjustable-30v-5a-dc-linear-power-supply-digital-regulated-lab-grade","price":143.99,"st":"buy"},
-{"id":"meter","group":"electronics","kind":"Meter","name":"Klein Tools MM420","note":"Auto-ranging digital multimeter","shop":"Home Depot","url":"https://www.homedepot.com/p/Klein-Tools-600-Volt-Digital-Multimeter-TRMS-Auto-Ranging-Temp-MM420/320822810","price":69.97,"st":"buy"},
-{"id":"solder","group":"electronics","kind":"Soldering","name":"Hakko FX-888DX","note":"Temperature-controlled station","shop":"Home Depot","url":"https://www.homedepot.com/p/Hakko-Soldering-Station-FX888DX-010SV/330880743","price":121.47,"st":"buy"},
-{"id":"gen","group":"electronics","kind":"Generator","name":"Siglent SDG1032X","note":"Dual-channel waveform generator · 30 MHz · List price","shop":"TEquipment","url":"https://www.tequipment.net/Siglent/SDG1032X/Function-Generator/","price":359,"st":"buy"},
-{"id":"logic","group":"electronics","kind":"Analyzer","name":"USB logic analyzer","note":"8 channels · 24 MHz","shop":"RobotShop","url":"https://www.robotshop.com/products/usb-logic-analyzer-24mhz-8-channel?variant=42358789800097","price":26.95,"st":"buy"},
-{"id":"esp","group":"electronics","kind":"Controller","name":"Adafruit ESP32 Feather V2","note":"Wireless microcontroller","shop":"Adafruit","url":"https://www.adafruit.com/product/5400","price":19.95,"st":"buy"},
-{"id":"uno","group":"electronics","kind":"Controller","name":"Arduino Uno Rev3","note":"ATmega328P development board","shop":"Best Buy","url":"https://www.bestbuy.com/product/arduino-a000066-uno-rev3/B77CT7FZC7/sku/12641604","price":27.6,"st":"buy"},
-{"id":"pico","group":"electronics","kind":"Controller","name":"Raspberry Pi Pico H","note":"RP2040 · Pre-soldered headers","shop":"Adafruit","url":"https://www.adafruit.com/product/5525","price":5,"st":"buy"},
-{"id":"kit","group":"electronics","kind":"Components","name":"ELEGOO Electronic Fun Kit","note":"Breadboard, resistors, capacitors, LEDs and more","shop":"Best Buy","url":"https://www.bestbuy.com/product/elegoo-electronic-fun-kit-with-breadboard-235-items-for-arduino--basic-starter-kit-for-beginners-resistor-capacitor-led/CZP4LVHQTK/sku/13424460","price":17.99,"st":"buy"},
-{"id":"amp","group":"electronics","kind":"Components","name":"TLV2462 dual op-amp","note":"Analog signal conditioning","shop":"Adafruit","url":"https://www.adafruit.com/product/808","price":4.95,"st":"buy"},
-{"id":"tools","group":"electronics","kind":"Tools","name":"iFixit Pro Tech Toolkit","note":"Drivers, tweezers and opening tools","shop":"iFixit","url":"https://store.ifixit.com/products/pro-tech-toolkit?variant=39371676844135","price":79.95,"st":"buy"},
-{"id":"cal","group":"electronics","kind":"Tools","name":"iGaging OriginCal","note":"6″ digital caliper","shop":"Grizzly","url":"https://www.grizzly.com/products/igaging-6-absolute-origincal-digital-caliper/t27455","price":68.95,"st":"buy"},
-{"id":"cut","group":"electronics","kind":"Tools","name":"Plato 170 flush cutters","note":"Trim component leads","shop":"Fabreeko","url":"https://www.fabreeko.com/products/plato-170-blue-flush-cutter-mini-diagonal-cutting-pliers?variant=45237357052159","price":2.99,"st":"buy"},
-{"id":"hold","group":"electronics","kind":"Tools","name":"KOTTO Helping Hands","note":"Four-arm PCB holder","shop":"Kotto","url":"https://buildkotto.com/products/kotto-helping-hands-soldering-third-hand-soldering-tool-pcb-holder-four-arms-helping-hands?variant=31109305892913","price":39.99,"st":"buy"},
-{"id":"esd","group":"electronics","kind":"ESD","name":"iFixit Portable Anti-Static Mat","note":"Grounded bench surface · Check included accessories","shop":"iFixit","url":"https://store.ifixit.com/products/portable-anti-static-mat?variant=39371673698407","price":34.95,"st":"buy"},
-{"id":"wrist","group":"electronics","kind":"ESD","name":"iFixit antistatic wrist strap","note":"Spare if needed","shop":"Best Buy","url":"https://www.bestbuy.com/product/ifixit-antistatic-wrist-strap/J38JT99F8G/sku/6400915","price":7.99,"st":"optional"},
-{"id":"fume","group":"electronics","kind":"Fans","name":"Hakko smoke absorber","note":"Bench filtration · Plan suitable ventilation","shop":"Micro Center","url":"https://www.microcenter.com/product/658869/hakko-15w-smoke-absorber","price":79.99,"st":"buy"},
-{"id":"drawers","group":"electronics","kind":"Storage","name":"Akro-Mils 44-drawer cabinet","note":"Small parts and fasteners","shop":"Zoro","url":"https://www.zoro.com/akro-mils-storage-cabinet-44-drawer-plastic-10144redblk/i/G6090629/","price":48.25,"st":"buy"},
-{"id":"wire","group":"electronics","kind":"Soldering","name":"American Recorder lead-free solder","note":"3.8 ft · Electronics solder","shop":"Guitar Center","url":"https://www.guitarcenter.com/American-Recorder-Technologies/Lead-Free-Solder-38-ft-1273887987149.gc","price":3.99,"st":"buy"},
-{"id":"a1","group":"printer","kind":"Printer","name":"Bambu Lab A1","note":"Standard printer · 256 × 256 × 256 mm","shop":"CATT","url":"https://shop.catt-llc.com/products/a1-3d-printer?variant=52729134285163","price":299,"st":"buy"},
-{"id":"pla","group":"printer","kind":"Filament","name":"Bambu Lab PLA Basic","note":"Black · 1 kg with spool","shop":"B&H Photo","url":"https://www.bhphotovideo.com/c/product/1940032-REG/bambu_lab_a00_k00_1_75_1000_spl_us_pla_basic_black.html","price":17.99,"st":"buy"},
-{"id":"petg","group":"printer","kind":"Filament","name":"Bambu Lab PETG HF","note":"1 kg with spool · Choose color at checkout","shop":"Got Items","url":"https://www.gotitems.com/products/bambu-lab-petg-hf-filament-1kg-spool?variant=68288032145540","price":17.95,"st":"buy"},
-{"id":"cad","group":"printer","kind":"Software","name":"FreeCAD","note":"3D modeling and mechanical drawings","shop":"FreeCAD","url":"https://www.freecad.org/downloads.php","price":0,"st":"included"},
-{"id":"pcb","group":"printer","kind":"Software","name":"KiCad","note":"Circuit schematics and PCB layout","shop":"KiCad","url":"https://www.kicad.org/download/","price":0,"st":"included"},
-{"id":"slicer","group":"printer","kind":"Software","name":"Bambu Studio","note":"Slicing and print preparation","shop":"Bambu Lab","url":"https://bambulab.com/en/download/studio","price":0,"st":"included"},
-{"id":"muon","group":"projects","kind":"Detector","name":"CosmicWatch muon detector","note":"$150–400 per detector · Link to a candidate SiPM. Check the v3X parts list first.","shop":"DigiKey","url":"https://www.digikey.com/en/products/detail/onsemi/MICROFC-60035-SMT-TR1/9744774","price":275,"st":"buy","extra":"https://github.com/spenceraxani/CosmicWatch-Desktop-Muon-Detector-v3X"},
-{"id":"cloud","group":"projects","kind":"Chamber","name":"Diffusion cloud chamber","note":"$50–150 · Background tracks · Link to a clear glass vessel","shop":"Keep It Simple","url":"https://www.keepitsimplesandiego.com/products/16-oz-straight-sided-glass-jar-keep-it-simple-san-diego?variant=56709920030886","price":100,"st":"buy"},
-{"id":"spectra","group":"projects","kind":"Optics","name":"Optical spectrometer","note":"$80–250 · Link to diffraction grating sheets","shop":"Rainbow Symphony","url":"https://www.rainbowsymphony.com/products/diffraction-grating-sheets","price":165,"st":"buy"},
-{"id":"radio","group":"projects","kind":"Radio","name":"Hydrogen-line radio telescope","note":"$200–600 · Link to SAWbird+ H1 filter and amplifier","shop":"Nooelec","url":"https://www.nooelec.com/store/sdr/sdr-addons/sawbird/sawbird-retail.html","price":400,"st":"buy"},
-{"id":"mount","group":"projects","kind":"Motion","name":"Motorized telescope tracker","note":"$100–350 · Link to stepper motor for a custom mount","shop":"SparkFun","url":"https://www.sparkfun.com/stepper-motor-32-oz-in-200-steps-rev-1200mm-wire.html","price":225,"st":"buy"},
-{"id":"interf","group":"projects","kind":"Optics","name":"Michelson interferometer","note":"$150–500 · Link to a 50/50 beamsplitter for 638 nm","shop":"SyronOptics","url":"https://syronoptics.com/products/so2020007?variant=51926020784411","price":325,"st":"buy"},
-{"id":"weather","group":"projects","kind":"Sensor","name":"Environmental monitoring network","note":"$50–150 · Link to BME280 pressure, temperature and humidity sensor","shop":"Adafruit","url":"https://www.adafruit.com/product/2652","price":100,"st":"buy"},
-{"id":"desk","group":"workspace","kind":"Furniture","name":"CAPHAUS 63″ desk","note":"Black · Gaming or study surface","shop":"Home Depot","url":"https://www.homedepot.com/p/CAPHAUS-63-in-Rectangular-Black-Wood-Computer-Desk-Work-Desk-for-Home-Office-Use-FOT-CH6324M-BK/335308785","price":83.99,"st":"buy"},
-{"id":"bench","group":"workspace","kind":"Furniture","name":"Husky adjustable workbench","note":"52 × 24″ · Two drawers · Electronics bench","shop":"Home Depot","url":"https://www.homedepot.com/p/Husky-52-in-W-x-24-in-D-2-Drawer-Adjustable-Height-Black-Work-Table-with-Solid-Wood-Top-HOLT5202B12/311742118","price":329,"st":"buy"},
-{"id":"lg","group":"workspace","kind":"Monitor","name":"LG UltraFine 32″ 4K","note":"IPS · Primary research display · Membership may apply","shop":"Costco","url":"https://www.costco.com/p/-/lg-32-ultrafine-4k-uhd-ips-60hz-computer-monitor/4000287902","price":299.99,"st":"buy"},
-{"id":"dell","group":"workspace","kind":"Monitor","name":"Dell P2425H","note":"24″ IPS · Pivot stand for portrait mode","shop":"Central","url":"https://www.centralcomputer.com/dell-p2425h-24in-class-full-hd-led-monitor1920x1080-ips-panel-250-nit-5ms-100hz-hdmi-vga-dp-usb-black-silver.html","price":179.99,"st":"buy"},
-{"id":"white","group":"workspace","kind":"Study","name":"Universal dry erase board","note":"48 × 36″ · Derivations and project sketches","shop":"Black Hills","url":"https://www.bhoffice.com/products/unv-43624-universal-dry-erase-board-48-4-ft-width-x-36-3-ft-height-white-melamin?variant=67991498948682","price":28.31,"st":"buy"},
-{"id":"notes","group":"workspace","kind":"Study","name":"Leuchtturm1917 squared notebook","note":"Hardcover A5 · Lab notes","shop":"Penny Post","url":"https://shoppennypost.com/products/leuchtturm1917-a5-squared-hardcover-notebook?variant=35849586409637","price":26.5,"st":"buy"},
-{"id":"lan","group":"workspace","kind":"Network","name":"Monoprice Cat6 Ethernet cable","note":"100 ft · Measure the route before ordering","shop":"Walmart","url":"https://www.walmart.com/ip/Monoprice-102333-100-24-AWG-CAT-6-UTP-Ethernet-Network-Cable-White/40502498","price":42.07,"st":"buy"},
-{"id":"moca","group":"workspace","kind":"Network","name":"ScreenBeam ECB7250 pair","note":"MoCA 2.5 · Alternative to running Cat6 over two floors","shop":"B&H Photo","url":"https://www.bhphotovideo.com/c/product/1729474-REG/actiontec_ecb7250k02_moca_2_5_network.html","price":169.99,"st":"optional"},
-{"id":"switch","group":"workspace","kind":"Network","name":"TP-Link TL-SX105","note":"Five-port 10 GbE switch · For fast local transfers","shop":"Micro Center","url":"https://www.microcenter.com/product/708040/tp-link-tl-sx105-5-port-10g-desktop-switch","price":299.99,"st":"optional"},
-{"id":"gr","group":"books","kind":"Book","name":"Spacetime and Geometry","note":"Sean Carroll · General relativity","shop":"Barnes & Noble","url":"https://www.barnesandnoble.com/w/spacetime-and-geometry-sean-m-carroll/1131583730","price":85.43,"st":"buy","extra":"https://arxiv.org/abs/gr-qc/9712019"},
-{"id":"intro","group":"books","kind":"Book","name":"Introduction to Cosmology","note":"Barbara Ryden · Cosmic expansion","shop":"WR Book House","url":"https://www.whiterainbookhouse.com/products/introduction-to-cosmology-barbara-ryden-9781107154834?variant=44132392042751","price":57.99,"st":"buy"},
-{"id":"modern","group":"books","kind":"Book","name":"Modern Cosmology","note":"Scott Dodelson & Fabian Schmidt · Perturbations","shop":"Barnes & Noble","url":"https://www.barnesandnoble.com/w/modern-cosmology-scott-dodelson/1120849077","price":99.95,"st":"buy"},
-{"id":"found","group":"books","kind":"Book","name":"Physical Foundations of Cosmology","note":"Viatcheslav Mukhanov · Early universe","shop":"Barnes & Noble","url":"https://www.barnesandnoble.com/w/physical-foundations-of-cosmology-viatcheslav-mukhanov/1125520657?ean=9780521563987","price":141.99,"st":"buy"},
-{"id":"newman","group":"books","kind":"Book","name":"Computational Physics","note":"Mark Newman · Numerical methods","shop":"Barnes & Noble","url":"https://www.barnesandnoble.com/w/computational-physics-mark-newman/1113769084","price":48,"st":"buy"},
-{"id":"qft","group":"books","kind":"Book","name":"Quantum Field Theory and the Standard Model","note":"Matthew Schwartz · Field theory","shop":"Barnes & Noble","url":"https://shop.barnesandnoble.com/products/9781108976336?variant=46558337794289","price":104,"st":"buy"},
-{"id":"tong","group":"books","kind":"Study","name":"David Tong’s lecture notes","note":"Open course materials · Theoretical physics","shop":"Cambridge","url":"https://www.damtp.cam.ac.uk/user/tong/teaching.html","price":0,"st":"included"},
-{"id":"mit","group":"books","kind":"Study","name":"MIT OpenCourseWare","note":"Open lectures, problem sets and solutions","shop":"MIT","url":"https://ocw.mit.edu/","price":0,"st":"included"},
-{"id":"archiveP","group":"books","kind":"Study","name":"arXiv cosmology archive","note":"Cosmology and nongalactic astrophysics papers","shop":"arXiv","url":"https://arxiv.org/list/astro-ph.CO/recent","price":0,"st":"included"}
-];
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
 const paths={
+star:'M12 2.3 15 8.6l7 .9-5.1 4.9 1.3 7-6.2-3.3-6.2 3.3 1.3-7L2 9.5l7-.9Z',
+menu:'M3 6h18M3 12h18M3 18h18',
+locked:'M5 10h14v11H5zM8 10V7a4 4 0 1 1 8 0v3m-4 4v3',
+personal:'M12 22V10M12 15Q.5 16 2 6q10 0 10 9M12 11Q11 1 22 2q1 9-10 9',
+car:'M2 17h20v-5l-2-1-3-6H7l-3 6-2 1v5zm2-6h16M6 14h2m8 0h2M5 18v2m14-2v2',
+Telescope:'M3 11l12-8 4 8-14 4zm7 3-5 8m6-8 5 8m-5-8v8M14 4l4 7m0-9 4 8',
+
 search:'M20 20l-5-5 M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0',
-plus:'M12 4v16M4 12h16',x:'M6 6l12 12M6 18L18 6',download:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',edit:'M4 16 16.5 3.5a2 2 0 0 1 3 3L7 19l-4 1zM14.5 5.5l4 4',link:'M6 18 18 6M7 6h11v11',
 gaming:'M6 7h12c3 0 5 12 3 12s-4-4-6-4H9c-2 0-4 4-6 4S3 7 6 7ZM6 11h4m-2-2v4m7-1h.1m2-2h.1',
 research:'M3 4h18v7H3zM3 14h18v7H3zM6 7.5h1m3 0h.5m-4.5 10h1m3 0h.5',
 electronics:'M6 6h12v12H6zM9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4M10 10h4v4h-4z',
@@ -283,9 +174,8 @@ Power:'M14 2 4 14h7l-1 8 10-12h-7z',Graphics:'M2 6h20v12H2zM4 18v3M10 12a2.5 2.5
 Scope:'M2 4h20v16H2zm2 8h3l2-5 3 10 2-5h2m3-4v.5m0 4v.5',
 Tools:'M14 3a6 6 0 0 0-4.5 8L3 17.5 6.5 21l6.5-6.5a6 6 0 0 0 8-6L17 12l-5-5 3-4z',
 Network:'M3 8q9-8 18 0M6 12q6-6 12 0M9 16q3-3 6 0M12 20h.1',
-sort:'M7 19V5l-3 3m3-3 3 3m7-3v14l3-3m-3 3-3-3',up:'M12 20V4L6 10m6-6 6 6',down:'M12 4v16l-6-6m6 6 6-6'
 };
-const alias={Processor:'electronics',Controller:'electronics',Compute:'research',Monitor:'workspace',Display:'workspace','CPU cooler':'Fans',Printer:'printer',Book:'books',Study:'books',Software:'workspace',Bundle:'printer',Generator:'Scope',Analyzer:'Scope',Meter:'Scope',Soldering:'Tools'};
+const alias={Plant:'personal',Bugs:'personal',Habitat:'printer',Car:'car',Preferences:'star',Processor:'electronics',Controller:'electronics',Compute:'research',Monitor:'workspace',Display:'workspace','CPU cooler':'Fans',Printer:'printer',Book:'books',Study:'books',Software:'workspace',Bundle:'printer',Generator:'Scope',Analyzer:'Scope',Meter:'Scope',Soldering:'Tools'};
 function icon(t,n=18){return '<svg aria-hidden="true" width="'+n+'" height="'+n+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"><path d="'+(paths[alias[t]||t]||paths.printer)+'"/></svg>'}
 $$('i[data-icon]').forEach(el=>el.outerHTML=icon(el.dataset.icon));
 // Technical line drawings for the list covers
@@ -301,7 +191,7 @@ fan(24,33,14)+'<path d="M37 22h36v36H37z" fill="#272d31"/>'+seq(10,i=>'<path d="
 '<g transform="matrix(.92 -.32 0 1 265.8 80.8)"><path d="M4 152v6h15v-6m41 0v6h14v-6" fill="#121516"/><rect width="77" height="152" fill="#252b2f"/><rect x="6" y="3" width="65" height="146" fill="#191d20"/>'+[28,76,124].map(y=>fan(38.5,y,22)).join('')+seq(30,i=>'<path d="M'+(9+i*2)+' 4v144" stroke-width=".4" opacity=".32"/>')+'<path d="M3 2v148M74 2v148" stroke="#ff8548" stroke-width="2.5"/></g>'+
 '<g transform="matrix(.92 .32 .92 -.32 137 36)"><rect width="140" height="77" fill="#30363a"/><rect x="5" y="6" width="111" height="64"/>'+seq(23,i=>'<path d="M'+(8+i*4.7)+' 8v60" opacity=".55"/>')+'<circle cx="128" cy="57" r="4" stroke="#ff8548" stroke-width="2"/><path d="M123 14v7m6-7v7m-6 4v7m6-7v7m-4 6v5" stroke-width="2"/></g></g>'}
 function art(key){
-const main=key==='gaming'?tower():diagram(key);
+const main=key==='gaming'?tower():key==='car'?vehicle():key==='projects'?dobsonian():key==='personal'?plant():key==='favorites'?orbit():diagram(key);
 return '<svg class="art" aria-hidden="true" viewBox="0 0 480 254" fill="none"><g stroke="#9ca6ab" stroke-width=".65" opacity=".65"><path stroke-dasharray="4 5" d="M58 9l329 114M97 248l311-108M82 111 390 4M103 183l204 71"/><path d="M106 25v155m-5-156h11m-11 156h11M355 218l57-21m-60 17 6 9m52-30 6 8"/>'+[52,417].map(x=>[34,217].map(y=>'<path d="M'+x+' '+y+'h10m-5-5v10"/>').join('')).join('')+'</g>'+ main+'<g stroke="#ff8548" stroke-width="1"><path d="M'+(key==='gaming'?'324 86':'307 99')+'l36-37h48m-245 103-35 40H68"/><circle cx="'+(key==='gaming'?324:307)+'" cy="'+(key==='gaming'?86:99)+'" r="3" fill="#ff8548"/><circle cx="163" cy="152" r="3" fill="#ff8548"/>'+seq(5,i=>'<path d="M'+(397+i*4)+' 46l4-7"/>')+'</g></svg>'
 }
 function diagram(key){
@@ -314,117 +204,209 @@ workspace:'<path d="M-12 91h217v8H-12zm10 8v42h9V99m180 0v42h9V99M65 78h12v10H65
 books:seq(5,i=>'<g transform="translate('+(i%2*11)+' '+i*28+')"><rect width="162" height="27" rx="6" fill="#22282c"/><path d="M12 0v27m6-27v27m125-27v27m6-27v27"/><path d="M40 13h74" stroke="#ff8647" stroke-width="2"/></g>')}[key];
 return '<g stroke="#bbc6cc" stroke-width="1.3" stroke-linejoin="round" transform="translate(150 72) skewY(-6)">'+drawing+'</g>'
 }
-const categories={
-gaming:['Gaming PC','Stealth black · RTX 5070 · 1440p at 240 Hz','Parts list'],
-research:['Research PC','Linux hardware for simulations and data analysis.','Parts list'],
-electronics:['Electronics','Test instruments, controllers and tools for the workbench.','Bench equipment'],
-printer:['3D printing','A desktop printer, materials and design software.','Printing supplies'],
-projects:['Projects','Seven experiments, from muon detection to radio astronomy.','Project budgets'],
-workspace:['Workspace','Furniture, displays and wired networking for the lab.','Equipment'],
-books:['Books','A reading list for relativity, cosmology and numerical physics.','Reading list']};
-const options={gaming:{gaming:'Individual parts',bundle:'Micro Center bundle'},research:{starter:'Ryzen 9 · 16 cores',advanced:'Threadripper · 32 cores',hpc:'Dual GPU · 64 cores',spark:'DGX Spark'}};
-const filters={all:'All',buy:'To buy',owned:'Owned',optional:'Optional'},key='jl.lab.v1';
-const cash=v=>v.toLocaleString('en-US',{style:'currency',currency:'USD'});
-const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
-const valid=u=>{try{let x=new URL(u);return ['http:','https:'].includes(x.protocol)&&!x.username&&!x.password}catch{return false}};
-const clean=()=>({version:1,changes:{},custom:[],removed:[],modes:{gaming:'gaming',research:'starter'}});
-let state=clean(),page,filter='all',query='',sort='',asc=1,editing=null,current=[];
-const getMode=()=>state.modes[page]||page;
-function parseBackup(txt){
-const s=JSON.parse(txt),groups=[...Object.keys(categories),'bundle','starter','advanced','hpc','spark','linux','large'];
-const isItem=x=>x&&typeof x==='object'&&['name','shop','url','note','kind','group','id','st'].every(k=>typeof x[k]==='string'&&x[k].length<=2000)&&/^[a-zA-Z0-9_-]{1,80}$/.test(x.id)&&!Object.hasOwn(Object.prototype,x.id)&&groups.includes(x.group)&&x.name.trim()&&['owned','buy','included','optional'].includes(x.st)&&Number.isFinite(x.price)&&x.price>=0&&x.price<1e7&&(!x.url||valid(x.url))&&(!x.extra||typeof x.extra==='string'&&valid(x.extra));
-if(s.version!==1||!Array.isArray(s.custom)||!s.custom.every(isItem)||!Array.isArray(s.removed)||!s.removed.every(x=>typeof x==='string')||!Object.entries(s.changes).every(([id,x])=>isItem(x)&&id===x.id)||!Object.keys(options).every(k=>Object.hasOwn(options[k],s.modes[k])))throw Error();
-return {...s,modes:{gaming:s.modes.gaming,research:s.modes.research}};
+function technical(shape){return '<g stroke="#d4dbde" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">'+shape+'</g>'}
+function vehicle(){
+ return technical('<path fill="#262d33" d="M73 142L79 116Q83 110 139 101L185 69Q198 62 290 64L338 68 352 82 381 111 387 144 396 149 395 170 365 176 95 176 69 170 65 155Z"/><path d="M144 101L195 72 282 71 325 74 356 106 143 106ZM250 72L242 106M257 72L250 106M155 106L168 120 175 167H266L270 107M190 104l7-31M239 118h18m120-6H105m-27 11h31l-7 13H75m311-15h-19l-5 19h25m-251-32-1 17 15 19m217-38-34-34 19 1M80 153h17m75 0h119m74 0h24M70 165h28m72 1h123m72-2h29"/><path d="M64 172l36 4m69 0h125m71 0 28-5" stroke="#ff9350" stroke-width="3"/>'+[134,330].map(x=>'<g transform="translate('+x+' 164)"><circle r="33" fill="#192027"/><circle r="24"/><circle r="19" stroke="#ff995a"/><circle r="5"/>'+seq(10,j=>'<path transform="rotate('+36*j+')" d="M-2 5l-2 17h6L2 5" fill="#2e3439"/>')+'</g>').join('')+'<path stroke="#ff995a" d="M81 129h16m273 0h14"/><path d="M50 198h370" opacity=".55"/>')
 }
-function warn(){$('#storage').textContent='Storage unavailable · Download a backup to keep changes'}
-try{const saved=localStorage.getItem(key);if(saved)state=parseBackup(saved)}catch{warn()}
-function save(){try{localStorage.setItem(key,JSON.stringify(state));$('#storage').textContent='Changes saved in this browser only'}catch{warn()}}
-function members(){
-const mode=getMode(),groups=page==='research'?[mode,...(['advanced','hpc'].includes(mode)?['large']:[]),...(mode==='spark'?[]:['linux'])]:[page,...(mode==='bundle'?['bundle']:[])];
-let list=[...catalog,...state.custom].filter(x=>groups.includes(x.group)&&!state.removed.includes(x.id)&&!(mode==='bundle'&&['cpu','board','ram'].includes(x.id))).map(x=>state.changes[x.id]||x);
-if(mode==='bundle')list.sort((a,b)=>Number(b.id==='bundle')-Number(a.id==='bundle'));
-return list
+function dobsonian(){
+ return technical('<path d="M163 206l31-23h115l25 25-30 12H190zm0 0v8l27 12h115l29-12v-6" fill="#27313a"/><path d="M194 196l24-92 44 12 22 80h-90" fill="#20282e"/><g transform="rotate(-32 243 125)"><rect x="128" y="85" width="226" height="72" rx="12" fill="#2b323a"/><ellipse cx="350" cy="121" rx="17" ry="36" fill="#181d24" stroke="#ff9154" stroke-width="3"/><ellipse cx="350" cy="121" rx="13" ry="29"/><path d="M146 85q-22 34 0 72m160-72q-24 36 0 72m-36-72v-18h30v18m-26-18v-8h22v8m54 25v60m-14-30h26M161 96h120"/><circle cx="350" cy="120" r="6" fill="#ff905e"/></g><path fill="#242a30" d="M208 207l11-80a24 24 0 0 1 48 0l19 80Z"/><circle cx="243" cy="127" r="19" stroke="#ff9856"/><circle cx="243" cy="127" r="12"/><path d="M235 164h19l8 26h-31Z"/>')
 }
-function start(){
-const hash=location.hash.slice(1);page=Object.hasOwn(categories,hash)?hash:'gaming';
-const [title,desc,listtitle]=categories[page];document.title=title+' · Jack’s Lab';
-$('.tabs').innerHTML=Object.keys(categories).map(k=>'<a href="#'+k+'" '+(page===k?'aria-current="page"':'')+'>'+icon(k)+categories[k][0]+'</a>').join('');
-const selected=$('nav [aria-current]');if(selected.offsetLeft+selected.offsetWidth>$('.tabs').clientWidth+$('.tabs').scrollLeft||selected.offsetLeft<$('.tabs').scrollLeft)$('.tabs').scrollLeft=selected.offsetLeft-40;
-$('#title').textContent=title;$('#desc').textContent=desc;$('#listtitle').textContent=listtitle;
-$('#number').textContent='List 0'+(Object.keys(categories).indexOf(page)+1)+' / 0'+Object.keys(categories).length;
-$('#art').innerHTML=art(page);
-const sel=$('#config');sel.hidden=!options[page];if(!sel.hidden){sel.innerHTML=Object.entries(options[page]).map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('');sel.value=getMode()}
-sort='';clearSearch();render();
+function plant(){
+ return technical('<path d="M193 159l14 55q34 14 72 0l13-55M188 143q57 17 110 0v16q-55 16-110 0ZM188 143q40-15 110 0" fill="#283036"/>'+[-63,-38,-16,11,39,62].map((a,j)=>'<g transform="rotate('+a+' 242 146)"><path d="M242 146q-19-39 0-75 19 36 0 75Z" fill="#222a2e"/><ellipse cx="242" cy="61" rx="18" ry="28" stroke="#ff9856" fill="#2c3134"/><path d="M242 34v55"/>'+seq(12,i=>'<path transform="rotate('+i*30+' 242 61)" d="M242 61v-30" opacity=".45"/>')+'</g>').join(''))
 }
-function clearSearch(){filter='all';query='';$$('.search input').forEach(i=>i.value='')}
+function orbit(){return technical('<g transform="translate(244 125)">'+seq(4,i=>'<ellipse transform="rotate('+i*35+')" rx="121" ry="38"/>')+'<circle r="19" fill="#ff9657"/><circle cx="-121" r="5" fill="#ff9657"/></g>')}
+// Navigation and price display are read-only. Edit the source records in catalog.json.
+const pages={
+  gaming:['Gaming PC','A quiet, all-black gaming PC built around my RTX 5070.',[
+    ['parts','My picks'],['bundle','Store bundle'],['extras','Extras'],['owned','Already have']]],
+  books:['Books','Used copies are welcome. I’d love either of the Kafka letters in English.',[
+    ['classics','Classics'],['science','Physics'],['free','Free reading']]],
+  personal:['Personal','Carnivorous plants, little creatures and a few personal preferences.',[
+    ['plants','Plants'],['bugs','Invertebrates'],['other','Other']]],
+  car:['2004 VW Golf R32','My Mk4 R32 with a turbocharged 3.2 L VR6 and a six-speed manual.',[
+    ['body','Body repairs'],['check','Things to check'],['future','Later upgrades'],['history','Already done']]],
+  projects:['Projects','Instruments I want to make myself, starting with a telescope.',[
+    ['overview','All projects'],['scopebuild','Telescope parts'],['sky','Astronomy'],['lab','Lab experiments']]],
+  research:['Research PC','Compare separate computers for physics simulations and data analysis.',[
+    ['starter','Starter'],['advanced','Advanced'],['hpc','Dual GPU'],['spark','DGX Spark']]],
+  electronics:['Electronics','The tools and instruments for my home workbench.',[
+    ['first','Start here'],['test','Test equipment'],['chips','Circuits'],['all','Everything']]],
+  printer:['3D printing','A printer for detector housings, telescope parts and other projects.',[
+    ['equipment','Printer'],['materials','Filament'],['software','Free software']]],
+  workspace:['Workspace','A workbench, research screens and a better wired connection.',[
+    ['work','Workbench'],['display','Monitors'],['network','Networking']]],
+  favorites:['Top picks','My favorite ideas across all the lists. Please check the notes before ordering.',[
+    ['all','All picks'],['gifts','Under $50'],['pc','PC parts'],['ideas','Other picks']]]
+};
+const short={car:'R32',printer:'3D printing'};
+const subheads={
+  'gaming/parts':['PC parts & monitor',''],
+  'gaming/bundle':['Bundle build','This in-store deal replaces the processor, motherboard and memory in My picks. It uses an ASUS board and CL36 memory. Buy one setup, not both.'],
+  'gaming/extras':['Optional extras','These are alternatives and add-ons. They are excluded from the main build.'],
+  'gaming/owned':['Already covered','These parts are locked. I’m reusing them or getting them with the case.'],
+  'research/starter':['16-core Ryzen 9','My starting point for cosmology calculations, telescope images and data analysis.'],
+  'research/advanced':['32-core Threadripper','For running many calculations at once and larger simulations with one graphics card.'],
+  'research/hpc':['64 cores and two graphics cards','A long-term idea for specialized software. Confirm electrical service, cooling, slot spacing and compatibility before any purchase.'],
+  'research/spark':['NVIDIA DGX Spark','An alternative computer for AI projects. The second unit is optional.'],
+  'books/classics':['Letters & novels',''],
+  'books/science':['Physics on a budget','These are lower-cost copies, sometimes older editions. Used listings sell quickly. Check shipping and the edition before ordering.'],
+  'books/free':['Read online','The lecture notes are useful companions to the textbooks.'],
+  'personal/plants':['Carnivorous plants',''],
+  'personal/bugs':['Invertebrates & habitats','Please ask me before ordering any live animals. I’ll arrange the habitat and delivery first.'],
+  'personal/other':['Personal preferences',''],
+  'car/body':['Bodywork first','The splitter is gone, and the skirts and fenders need attention. Check with me before ordering parts for this modified car.'],
+  'car/check':['Recheck list','No check-engine light right now. The car has been mostly fine during the cold weather. These are earlier reports to revisit, not confirmed faults.'],
+  'car/future':['Possible upgrades','Ideas only. Confirm the fit on this turbo build before ordering.'],
+  'car/history':['Installed or acquired','Already on the car or in hand. These entries are locked and have no purchase price.'],
+  'projects/overview':['Projects I want to build','Estimates cover the whole project. Store links for the experiments show one example component.'],
+  'projects/scopebuild':['6-inch Dobsonian','I want to build a Newtonian telescope and its base. This is a starting design. Please check the optical layout with me before buying parts.'],
+  'projects/sky':['Astronomy projects','Prices are project estimates. Check the design before buying individual parts.'],
+  'projects/lab':['Lab experiments','Prices cover the whole experiment. Each store link shows an example part.'],
+  'favorites/all':['My first choices',''],
+  'favorites/gifts':['Picks under $50',''],
+  'favorites/pc':['Gaming priorities',''],
+  'favorites/ideas':['Books, projects & car','']
+};
+const classics=['milena','father','trial','metamorphosis','notesUnder','stranger'];
+const single=['case','cpu','board','ram','cool','ssd','oled'];
+const projects=['telescope','muon','radio','mount','cloud','spectra','interf','weather'];
+const circuits=['esp','uno','pico','kit','amp'],tests=['scope','gen','logic'];
+const groupings={
+ gaming:{parts:single,bundle:['bundle','case','cool','ssd','oled'],extras:['lcd','win','aio'],owned:['gpu','psu','boot','archive','second','fan']},
+ books:{classics,science:['intro','newman','modern','gr','found','qft'],free:['tong','mit','archiveP']},
+ personal:{plants:['sundew','flytrap'],bugs:['tarantula','milli','beetle','terrarium'],other:['smokes','cannabis']},
+ projects:{overview:projects,sky:['telescope','radio','mount'],lab:['muon','cloud','spectra','interf','weather']},
+ electronics:{test:tests,chips:circuits},printer:{equipment:['a1'],materials:['pla','petg'],software:['slicer','cad','pcb']},
+ workspace:{work:['bench','white','notes'],display:['lg','dell'],network:['lan','moca','switch']}
+};
+const dollars=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'});
+const clean=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let catalog=[], feed={}, checked=0, section='gaming', tab='parts';
+const urlOf=(s,t)=>'#'+s+(t?'/'+t:'');
+const get=id=>catalog.find(x=>x.id===id);
+function offers(x){
+ const list=[];
+ if(!x.track||!checked||Date.now()-checked>86400000)return list;
+ for(const [id,store] of [[x.id,x],[x.id+'-alt',x.compare]]){
+  const v=feed[id];
+  if(store&&v?.url===store.url&&(v.unavailable===true||(Number.isFinite(v.price)&&v.price>0&&v.price<1e6))){
+   list.push({price:v.price,unavailable:v.unavailable,url:store.url,shop:store.shop})
+  }
+ }
+ return list.sort((a,b)=>(a.price??Infinity)-(b.price??Infinity));
+}
+function price(x){
+ if(x.lock)return {};
+ if(x.rollup)return {value:total(catalog.filter(o=>o.group==='scopebuild')),label:'Project estimate'};
+ const records=offers(x),best=records[0];
+ if(best?.price)return {value:best.price,label:stamp(),live:true,...best};
+ if(best?.unavailable&&(!x.compare||records.length===2))return {label:'Out of stock · est.',value:x.price,unavailable:true};
+ if(best?.unavailable&&x.compare&&best.url===x.url)return {label:'Check store',...x.compare};
+ return {value:x.price,label:!x.price?'':x.used?'Used · est.':x.stockNote|| (x.estimate?'Estimate':'Est. · Dec 17, 2026')};
+}
+function total(rows){return rows.reduce((s,x)=>s+(x.st==='buy'&&!x.lock?Math.round((price(x).value||0)*100):0),0)/100}
+function stamp(){
+ const mins=Math.max(0,Math.floor((Date.now()-checked)/60000));
+ return 'Checked '+(mins<1?'just now':mins<60?mins+' min ago':Math.floor(mins/60)+' hr ago')
+}
+function chosen(){
+ const ids=groupings[section]?.[tab];if(ids)return ids.map(get).filter(Boolean);
+ if(section==='electronics')return catalog.filter(x=>x.group==='electronics'&&(tab==='all'||![...tests,...circuits].includes(x.id)));
+ if(section==='research')return catalog.filter(x=>[tab,...(['advanced','hpc'].includes(tab)?['large']:[]),...(tab==='spark'?[]:['linux'])].includes(x.group));
+ if(section==='favorites')return catalog.filter(x=>x.star&&(tab==='all'||tab==='gifts'&&price(x).value>0&&price(x).value<50||tab==='pc'&&x.group==='gaming'||tab==='ideas'&&x.group!=='gaming'));
+ return catalog.filter(x=>x.group===tab)
+}
+function link(url,label,css=''){
+ if(!/^https:\/\//.test(url||''))return '';
+ return '<a '+(css?'class="'+css+'" ':'')+'href="'+clean(url)+'" target="_blank" rel="noopener noreferrer">'+clean(label)+' '+icon('link',16)+'</a>';
+}
+function item(x){
+ const pr=price(x), locked=x.lock, tag=x.star?'<div class="reason">'+icon('star',16)+'Top pick</div>':x.st==='optional'?'<div class="meta">Optional</div>':'';
+ let store=pr.url||x.url, retailer=pr.shop||x.shop;
+ const alt=pr.url===x.compare?.url&&pr.url?x:x.compare;
+ const altOffer=alt?.url&&offers(x).find(v=>v.url===alt.url);
+ const hint=altOffer?.unavailable?' (out of stock)':altOffer?.price?' · '+dollars(altOffer.price):alt===x&&x.price<pr.value?' · est. '+dollars(x.price):'';
+ const secondary=alt?.url?link(alt.url,'Also at '+alt.shop+hint):'';
+ const extra=x.extra?link(x.extra,x.extraLabel):secondary;
+ const cta=x.rollup?'<a class="cta" href="#projects/scopebuild">Telescope parts '+icon('Telescope',19)+'</a>':locked?'<span class="status">'+icon('locked',16)+(x.id==='fan'?'Included':x.group==='history'?'Already have':'Owned')+'</span>':link(store,retailer,'cta');
+ const val=pr.value;
+ const cost=val==null?'':'<div class="priceBlock"><strong>'+(val===0?'Free':(x.estimate||x.rollup?'~':'')+dollars(val))+'</strong><small class="'+(pr.live?'current':'')+'">'+clean(pr.label)+'</small></div>';
+ return '<article class="item '+(x.star?'starred':'')+'"><span class="tile">'+icon(x.kind,25)+'</span><div class="copy">'+tag+'<h3>'+clean(x.name)+'</h3><p>'+clean(x.note)+'</p>'+extra+'</div>'+cost+cta+'</article>'
+}
+function group(title,rows){
+ if(!rows.length)return '';
+ return '<details class="group"><summary>'+clean(title)+' ('+rows.length+')</summary>'+rows.map(item).join('')+'</details>'
+}
+function readRoute(){
+ let [s,t]=location.hash.slice(1).split('/');
+ section=Object.hasOwn(pages,s)?s:'gaming';
+ tab=pages[section][2].some(o=>o[0]===t)?t:pages[section][2][0][0];
+ $('#search').value='';toggle(false);render();
+}
 function render(){
-current=members();
-const owned=current.filter(x=>x.st==='owned').length,buy=current.filter(x=>x.st==='buy'),total=buy.reduce((n,x)=>n+Math.round(x.price*100),0)/100;
-const progress=100*owned/(owned+buy.length||1);
-$('#stats').innerHTML='<div><small>'+(page==='projects'?'Estimated left':'Remaining cost')+'</small><strong>'+cash(total)+'</strong></div><div><small>To buy</small><strong>'+buy.length+'</strong></div><div><small>Owned</small><strong>'+owned+' / '+(owned+buy.length)+'</strong><span class="track"><b style="width:'+progress+'%"></b></span></div>';
-const notes={research:'Planning configurations only. Check current pricing, memory support, dimensions and power requirements before ordering.',projects:'Each price starts at the midpoint of the project range. Store links point to individual components, not full kits. Check the project design before buying.'};
-const note=getMode()==='bundle'?'This in-store bundle replaces the separate processor, MSI motherboard and CL30 memory. It includes an ASUS board and CL36 memory.':notes[page];
-$('#note').hidden=!note;$('#note').textContent=note||'';
-$('.filters').innerHTML=Object.entries(filters).map(([k,t])=>'<button data-filter="'+k+'" aria-pressed="'+(filter===k)+'">'+t+'</button>').join('');
-const rows=current.filter(x=>(filter==='all'||x.st===filter)&&[x.name,x.kind,x.note,x.shop].join(' ').toLowerCase().includes(query));
-if(sort)rows.sort((a,b)=>asc*(sort==='price'?a.price-b.price:a.name.localeCompare(b.name)));
-$('#count').textContent=rows.length;
-for(const [field,label] of [['Name','Item'],['Price','Price']])$('#by'+field).innerHTML=label+icon(sort===field.toLowerCase()?(asc===1?'up':'down'):'sort',13);
-$('#rows').innerHTML=rows.map(x=>{
-const fixed=x.st==='included',check=x.st==='owned'||fixed;
-const price=fixed?(x.price?'Included':x.id==='fan'?'$0.00':'Free'):cash(x.price);
-const type=filters[x.st]||'Included';
-return '<article class="row" data-id="'+esc(x.id)+'"><input type="checkbox" class="check" aria-label="Mark '+esc(x.name)+' as owned" '+(check?'checked ':'')+(fixed?'disabled':'')+'>'+
-'<div class="maincell"><span class="icon">'+icon(x.kind,23)+'</span><div style="min-width:0"><button class="name" data-edit>'+esc(x.name)+'</button><div class="detail">'+esc(x.note)+(x.extra&&valid(x.extra)?' · <a target="_blank" rel="noopener noreferrer" href="'+esc(x.extra)+'">'+(x.id==='gr'?'Lecture notes':'Build guide')+' ↗</a>':'')+'</div></div></div>'+
-'<span class="kind">'+esc(x.kind)+'</span><span class="badge '+x.st+'">'+type+'</span><span class="money">'+(page==='projects'&&!fixed?'~':'')+price+(x.st==='owned'?'<div class="detail">Excluded</div>':'')+'</span>'+
-(x.url&&valid(x.url)?'<a class="link" target="_blank" rel="noopener noreferrer" href="'+esc(x.url)+'" aria-label="'+esc(x.shop||'Open link')+' · '+esc(x.name)+'">'+esc(x.shop||'Open link')+icon('link',15)+'</a>':'<button class="link" data-edit>Add link</button>')+'<button class="pencil" data-edit aria-label="Edit '+esc(x.name)+'">'+icon('edit',16)+'</button></article>'
-}).join('')||'<div class="empty">No items here yet.<button class="btn" id="showAll">'+(current.length?'Clear filters':'Add item')+'</button></div>';
+ if(!catalog.length)return;
+ const term=$('#search').value.toLowerCase().trim(),search=Boolean(term);
+ const [title,description,options]=pages[section], cover=search?'favorites':section;
+ document.title=(search?'Search':title)+' · Jack’s Wishlist';
+ $('#title').textContent=search?'Search results':title;
+ $('#description').textContent=search?'Matches from every list and every build.':description;
+ if($('#visual').dataset.key!==cover){$('#visual').innerHTML=art(cover);$('#visual').dataset.key=cover}
+ for(const el of $$('#nav a,.favorites')){
+  if(!search&&el.hash==='#'+section)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current')
+ }
+ const key=section+'/'+tab;
+ let rows=search?catalog.filter(x=>term.split(/\s+/).every(w=>[x.note,x.name,x.kind,x.shop,x.group,x.compare?.shop].join(' ').toLowerCase().includes(w))):chosen();
+ const [heading,summary]=subheads[key]||[options.find(([t])=>t===tab)[1],''];
+ const currentMode=$('#modes');
+ const buttons=search?'':options.map(([t,text])=>'<a href="'+urlOf(section,t)+'" '+(tab===t?'aria-current="page"':'')+'>'+text+'</a>').join('');
+ if(currentMode.dataset.state!==(search?'search':key)){currentMode.innerHTML=buttons;currentMode.dataset.state=search?'search':key}
+ $('#intro').textContent=search?'':summary;
+ $('#section').textContent=search?rows.length+' match'+(rows.length===1?'':'es'):heading;
+ let showCost=!search&&(key==='gaming/parts'||key==='gaming/bundle'||section==='research'||key==='projects/scopebuild');
+ $('#balance').innerHTML=showCost?'Estimated total <strong>'+dollars(total(rows))+'</strong>':'';
+ const restore=$$('.group[open]').map(d=>d.querySelector('summary').textContent);
+ let aside='';
+ if(!search){
+  if(['gaming/parts','gaming/bundle'].includes(key))aside=group('Already covered',groupings.gaming.owned.map(get));
+  if(key==='projects/scopebuild')aside='<p class="footnote">'+link('https://stellafane.org/tm/dob/','Stellafane telescope plans')+'</p>';
+  if(section==='research')aside='<p class="footnote">These are possible builds, not finalized orders. Choose one tier at a time. Optional items are excluded from the estimate.</p>';
+  if(section==='books'&&tab==='free')aside='<p class="footnote">'+link(get('gr').extra,'Sean Carroll’s relativity lectures')+'</p>';
+ }
+ $('#results').innerHTML=rows.length?rows.map(item).join(''):'<div class="empty">No matches. <button id="clear">Clear search</button></div>';
+ $('#more').innerHTML=aside;for(const d of $$('.group'))if(restore.includes(d.querySelector('summary').textContent))d.open=true;
+ $('#freshness').textContent=checked&&Date.now()-checked<86400000?'Store check · '+new Date(checked).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'}):'Prices are estimates · Dec 17, 2026';
 }
-$('#config').onchange=e=>{state.modes[page]=e.target.value;clearSearch();save();render()};
-$('.filters').onclick=e=>{const k=e.target.dataset.filter;if(k){filter=k;render();$('.filters [aria-pressed=true]').focus({preventScroll:true})}};
-for(const field of ['Name','Price'])$('#by'+field).onclick=()=>{const k=field.toLowerCase();asc=sort===k?-asc:1;sort=k;render()};
-$$('.search input').forEach(i=>i.oninput=()=>{query=i.value.trim().toLowerCase();$$('.search input').forEach(el=>{if(el!==i)el.value=i.value});render()});
-document.addEventListener('keydown',e=>{if(e.key==='/'&&!$('dialog[open]')&&!['INPUT','SELECT'].includes(e.target.tagName)){e.preventDefault();$$('.search input').find(i=>i.offsetWidth)?.focus()}});
-const form=$('#form'),editor=$('#editor'),files=$('#files');
-function openEditor(x){
-editing=x;form.reset();$('#remove').hidden=!x;$('#editTitle').textContent=x?'Edit item':'Add item';
-$('#where').textContent=categories[page][0]+(options[page]?' · '+options[page][getMode()]:'')+' · Saved on this browser';
-if(x)for(const el of form.elements)if(el.name)el.value=x[el.name]??'';
-editor.showModal();
+function toggle(open){$('#nav').classList.toggle('open',open);$('#browse').setAttribute('aria-expanded',open)}
+$('#browse').onclick=()=>toggle(!$('#nav').classList.contains('open'));
+$('#search').oninput=()=>{toggle(false);render()};
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a');
+ if(e.target.id==='clear')readRoute();
+ if(a?.getAttribute('href')?.startsWith('#')&&a.closest('article'))window.scrollTo(0,0);
+ if(a?.getAttribute('href')?.startsWith('#')&&a.hash===location.hash)readRoute();
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){toggle(false);if($('#search').value)readRoute()}});
+$('#nav').innerHTML=Object.keys(pages).filter(k=>k!=='favorites').map(k=>'<a href="#'+k+'">'+icon(k)+' '+(short[k]||pages[k][0])+'</a>').join('');
+window.addEventListener('hashchange',readRoute);
+async function refresh(){
+ const base='https://raw.githubusercontent.com/jacklittle4/jacklittle4.github.io/lab-prices/lab/offers.json';
+ try{
+  const response=await fetch(base,{cache:'no-cache',credentials:'omit',referrerPolicy:'no-referrer'});
+  if(!response.ok)throw Error();
+  const result=await response.json(),when=Date.parse(result.checked);
+  if(result.items&&Number.isFinite(when)&&when<=Date.now()+300000&&when>=checked){checked=when;feed=result.items}
+ }catch{ /* Keep the previous dated feed or estimates if the network is offline. */ }
+ render();
 }
-$('#add').onclick=()=>openEditor(null);
-$$('.close').forEach(b=>b.onclick=()=>b.closest('dialog').close());
-$('#rows').onclick=e=>{
-if(e.target.id==='showAll'){if(!current.length)return openEditor(null);clearSearch();render();return}
-let row=e.target.closest('article');if(!row)return;
-let x=current.find(x=>x.id===row.dataset.id);
-if(e.target.closest('[data-edit]'))return openEditor(x);
-if(e.target.matches('.check')){
-state.changes[x.id]={...x,st:e.target.checked?'owned':x.prev==='optional'?'optional':'buy',prev:x.st};
-save();render();$('#rows [data-id="'+x.id+'"] .check')?.focus({preventScroll:true})
-}};
-form.onsubmit=e=>{
-e.preventDefault();let obj=Object.fromEntries(new FormData(form));
-for(let k in obj)obj[k]=obj[k].trim();
-if(!obj.name||obj.url&&!valid(obj.url)){alert('Provide an item name and a valid web link or leave the link blank.');return}
-obj.price=Number(obj.price);obj.kind||='Other';if(obj.url&&!obj.shop)obj.shop=new URL(obj.url).hostname.replace(/^www\./,'');
-if(editing)state.changes[editing.id]={...editing,...obj};
-else{state.custom.push({...obj,id:'item'+Date.now(),group:page==='research'?getMode():page});clearSearch();sort=''}
-save();editor.close();render();
-if(!editing)$('#rows .row:last-child')?.scrollIntoView({block:'nearest'})
-};
-$('#remove').onclick=()=>{if(!editing||!confirm('Remove this item from your local list?'))return;state.removed.push(editing.id);editor.close();save();render()};
-$('#backup').onclick=()=>files.showModal();
-$('#download').onclick=()=>{const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));link.download='jacks-lab-backup.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)};
-$('#reset').onclick=()=>{if(confirm('Reset all lists and delete local changes?')){state=clean();save();files.close();start()}};
-$('#restore').onclick=()=>$('#upload').click();
-$('#upload').onchange=async e=>{
-const f=e.target.files[0];if(!f)return;
-try{if(f.size>5000000)throw Error();const restored=parseBackup(await f.text());if(confirm('Replace local edits on all lists with this backup?')){state=restored;save();files.close();start()}}
-catch{alert('Choose a valid Jack’s Lab JSON backup under 5 MB.')}finally{e.target.value=''}
-};
-window.addEventListener('hashchange',start);
-start();
+async function init(){
+ try{
+  const r=await fetch('./catalog.json',{cache:'no-cache'});
+  if(!r.ok)throw Error();
+  catalog=await r.json();readRoute();refresh();
+  setInterval(()=>{if(!document.hidden)refresh()},15*60*1000);
+ }catch{ $('#description').textContent='The list couldn’t load. Please refresh the page to try again.' }
+}
+init();
 </script>
 </body>
 </html>
