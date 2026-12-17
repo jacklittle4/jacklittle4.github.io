@@ -115,6 +115,9 @@ footer{justify-content:space-between;font-size:13px;gap:10px;color:#606b73;paddi
  footer{display:block;font-size:12px}footer span{display:block;margin-bottom:6px}
 }
 @media(max-width:370px){.favorites{font-size:13px;padding:0 7px}.brand{font-size:19px}.brand svg{width:28px}.legend{font-size:12px}.modes a{font-size:13px}.cta{font-size:13px}.hero p{font-size:13px}.art{height:95px}.mast{gap:9px 5px}.frame{width:94%}}
+
+.list-heading{font-size:17px;font-weight:650;margin:14px 4px 3px;color:#616775;letter-spacing:0}
+.modes{flex-wrap:wrap}
 </style>
 </head>
 <body>
@@ -220,13 +223,13 @@ const pages={
   gaming:['Gaming PC','A quiet, all-black gaming PC built around my RTX 5070.',[
     ['parts','My picks'],['bundle','Store bundle'],['extras','Extras'],['owned','Already have']]],
   books:['Books','Used copies are welcome. I’d love either of the Kafka letters in English.',[
-    ['classics','Classics'],['science','Physics'],['free','Free reading']]],
+    ['classics','Classics'],['science','Physics'],['math','Mathematics'],['languages','Languages'],['free','Free reading'],['owned','Already have']]],
   personal:['Personal','Carnivorous plants, little creatures and a few personal preferences.',[
-    ['plants','Plants'],['bugs','Invertebrates'],['other','Other']]],
+    ['plants','Plants'],['spiders','Tarantulas'],['bugs','Other invertebrates'],['other','Other']]],
   car:['2004 VW Golf R32','My Mk4 R32 with a turbocharged 3.2 L VR6 and a six-speed manual.',[
-    ['body','Body repairs'],['check','Things to check'],['future','Later upgrades'],['history','Already done']]],
+    ['body','Body repairs'],['check','Things to check'],['future','Later upgrades'],['ftxmanual','FTX700 · Manual'],['ftxdsg','FTX700 · DSG'],['history','Already done']]],
   projects:['Projects','Instruments I want to make myself, starting with a telescope.',[
-    ['overview','All projects'],['scopebuild','Telescope parts'],['sky','Astronomy'],['lab','Lab experiments']]],
+    ['overview','Start here'],['scopebuild','6-inch parts'],['sky','More telescopes'],['mounts','Mounts & optics'],['weekend','Weekend ideas'],['lab','Longer builds']]],
   research:['Research PC','Compare separate computers for physics simulations and data analysis.',[
     ['starter','Starter'],['advanced','Advanced'],['hpc','Dual GPU'],['spark','DGX Spark']]],
   electronics:['Electronics','The tools and instruments for my home workbench.',[
@@ -250,32 +253,38 @@ const subheads={
   'research/spark':['NVIDIA DGX Spark','An alternative computer for AI projects. The second unit is optional.'],
   'books/classics':['Letters & novels',''],
   'books/science':['Physics on a budget','These are lower-cost copies, sometimes older editions. Used listings sell quickly. Check shipping and the edition before ordering.'],
+  'books/math':['Mathematics','Work through inexpensive older editions, from proofs to graduate-level analysis. Prices are used-copy budgets, not guaranteed listings.'],
+  'books/languages':['Language learning','Chinese, Japanese, German, Spanish and French. Look for inexpensive used editions; free resources are listed with each language.'],
+  'books/owned':['My bookshelf','These books are already in my collection and locked. Please don’t buy another copy.'],
   'books/free':['Read online','The lecture notes are useful companions to the textbooks.'],
   'personal/plants':['Carnivorous plants',''],
-  'personal/bugs':['Invertebrates & habitats','Please ask me before ordering any live animals. I’ll arrange the habitat and delivery first.'],
+  'personal/spiders':['Tarantulas','Arboreal species and baboons are my favorites, especially the Gooty sapphire. Ask me before ordering; I’ll confirm captive-bred availability, species, enclosure, legal shipping and delivery. Some are advanced-care Old World species.'],
+  'personal/bugs':['Other invertebrates','Please ask me before ordering any live animals. I’ll arrange the habitat and delivery first.'],
   'personal/other':['Personal preferences',''],
-  'car/body':['Bodywork first','The splitter is gone, and the skirts and fenders need attention. Check with me before ordering parts for this modified car.'],
+  'car/body':['Bodywork first','The front splitter is gone, and the add-on side skirt splitters need replacing. Check with me before ordering parts for this modified car.'],
   'car/check':['Recheck list','No check-engine light right now. The car has been mostly fine during the cold weather. These are earlier reports to revisit, not confirmed faults.'],
-  'car/future':['Possible upgrades','Ideas only. Confirm the fit on this turbo build before ordering.'],
+  'car/future':['Possible upgrades','Ideas only. Confirm the fit on this turbo build before ordering. The FTX700 is a separate long-term plan.'],
+  'car/ftxmanual':['FTX700 · keep the manual','Planning budget only. Includes common engine and supporting parts plus the MQ500 and clutch. Confirm with HPA which current parts can be reused. Labor, fabrication, taxes and contingency are not included.'],
+  'car/ftxdsg':['FTX700 · DSG conversion','Alternative to the manual plan, not an additional purchase. Same engine parts, different gearbox. Confirm Mk4 manual-to-DSG electronics and installation with HPA. Labor, fabrication, taxes and contingency are not included.'],
   'car/history':['Installed or acquired','Already on the car or in hand. These entries are locked and have no purchase price.'],
-  'projects/overview':['Projects I want to build','Estimates cover the whole project. Store links for the experiments show one example component.'],
+  'projects/overview':['What I want to build first','Start with the 6-inch Dobsonian, then build the tracking platform. The other projects are ideas for evenings and weekends. Costs are whole-project planning estimates.'],
   'projects/scopebuild':['6-inch Dobsonian','I want to build a Newtonian telescope and its base. This is a starting design. Please check the optical layout with me before buying parts.'],
-  'projects/sky':['Astronomy projects','Prices are project estimates. Check the design before buying individual parts.'],
-  'projects/lab':['Lab experiments','Prices cover the whole experiment. Each store link shows an example part.'],
+  'projects/sky':['Telescopes of different sizes','Compare a small portable Newtonian, the first 6-inch Dobsonian and larger visual scopes. Estimates cover complete builds, not just mirrors.'],
+  'projects/mounts':['Mounts and optical testing','Build the equatorial platform to suit the 6-inch Dob first. Try a custom motorized mount and mirror testing later.'],
+  'projects/weekend':['Feasible weekend projects','Start with simple, measurable experiments or data analysis using my existing PC.'],
+  'projects/lab':['Longer experimental builds','These take more time or specialized equipment. Costs cover the whole experiment; store links may show an example component.'],
   'favorites/all':['My first choices',''],
   'favorites/gifts':['Picks under $50',''],
   'favorites/pc':['Gaming priorities',''],
   'favorites/ideas':['Books, projects & car','']
 };
-const classics=['milena','father','trial','metamorphosis','notesUnder','stranger'];
 const single=['case','cpu','board','ram','cool','ssd','oled'];
-const projects=['telescope','muon','radio','mount','cloud','spectra','interf','weather'];
+const projects=['telescope','mount','transit','photogate','spectra','skybrightness','weather','pbh','scope45','scope8','scope12','scopeEq','mirrorTest','radio','muon','cloud','interf'];
 const circuits=['esp','uno','pico','kit','amp'],tests=['scope','gen','logic'];
 const groupings={
- gaming:{parts:single,bundle:['bundle','case','cool','ssd','oled'],extras:['lcd','win','aio'],owned:['gpu','psu','boot','archive','second','fan']},
- books:{classics,science:['intro','newman','modern','gr','found','qft'],free:['tong','mit','archiveP']},
- personal:{plants:['sundew','flytrap'],bugs:['tarantula','milli','beetle','terrarium'],other:['smokes','cannabis']},
- projects:{overview:projects,sky:['telescope','radio','mount'],lab:['muon','cloud','spectra','interf','weather']},
+ gaming:{parts:single,bundle:['bundle','case','cool','ssd','oled'],extras:['lcd','aio'],owned:['gpu','psu','boot','archive','second','fan']},
+ personal:{plants:['sundew','flytrap'],spiders:['gooty','purple','versicolor','victori','irminia','cambridgei','starburst','feather','orangebaboon','goldenbaboon','arboreal'],bugs:['milli','beetle','orchid'],other:['smokes','afterhours']},
+ projects:{overview:projects.slice(0,8),sky:['telescope','scope45','scope8','scope12'],mounts:['mount','mirrorTest','scopeEq'],weekend:['transit','photogate','spectra','skybrightness','weather','pbh','cloud'],lab:['radio','muon','interf']},
  electronics:{test:tests,chips:circuits},printer:{equipment:['a1'],materials:['pla','petg'],software:['slicer','cad','pcb']},
  workspace:{work:['bench','white','notes'],display:['lg','dell'],network:['lan','moca','switch']}
 };
@@ -296,13 +305,16 @@ function offers(x){
  return list.sort((a,b)=>(a.price??Infinity)-(b.price??Infinity));
 }
 function price(x){
+ const p=unitPrice(x);if(x.qty&&Number.isFinite(p.value)){p.label=x.qty+' × '+dollars(p.value)+' · '+p.label;p.value*=x.qty;}return p;
+}
+function unitPrice(x){
  if(x.lock)return {};
  if(x.rollup)return {value:total(catalog.filter(o=>o.group==='scopebuild')),label:'Project estimate'};
  const records=offers(x),best=records[0];
  if(best?.price)return {value:best.price,label:stamp(),live:true,...best};
  if(best?.unavailable&&(!x.compare||records.length===2))return {label:'Out of stock · est.',value:x.price,unavailable:true};
  if(best?.unavailable&&x.compare&&best.url===x.url)return {label:'Check store',...x.compare};
- return {value:x.price,label:!x.price?'':x.used?'Used · est.':x.stockNote|| (x.estimate?'Estimate':'Est. · Dec 17, 2026')};
+ return {value:x.price,label:!x.price?'':x.stockNote?x.stockNote:x.used?'Used · est.':x.stockNote|| (x.estimate?'Estimate':'Est. · Dec 17, 2026')};
 }
 function total(rows){return rows.reduce((s,x)=>s+(x.st==='buy'&&!x.lock?Math.round((price(x).value||0)*100):0),0)/100}
 function stamp(){
@@ -311,6 +323,9 @@ function stamp(){
 }
 function chosen(){
  const ids=groupings[section]?.[tab];if(ids)return ids.map(get).filter(Boolean);
+ if(section==='books')return catalog.filter(x=>x.group==='books'&&x.shelf===tab);
+ if(section==='car'&&['ftxmanual','ftxdsg'].includes(tab))return catalog.filter(x=>x.group==='ftxcommon'||x.group===tab);
+ if(section==='car'&&tab==='future')return catalog.filter(x=>x.id==='ftxplan').concat(catalog.filter(x=>x.group==='future'&&x.id!=='ftxplan'));
  if(section==='electronics')return catalog.filter(x=>x.group==='electronics'&&(tab==='all'||![...tests,...circuits].includes(x.id)));
  if(section==='research')return catalog.filter(x=>[tab,...(['advanced','hpc'].includes(tab)?['large']:[]),...(tab==='spark'?[]:['linux'])].includes(x.group));
  if(section==='favorites')return catalog.filter(x=>x.star&&(tab==='all'||tab==='gifts'&&price(x).value>0&&price(x).value<50||tab==='pc'&&x.group==='gaming'||tab==='ideas'&&x.group!=='gaming'));
@@ -328,7 +343,7 @@ function item(x){
  const hint=altOffer?.unavailable?' (out of stock)':altOffer?.price?' · '+dollars(altOffer.price):alt===x&&x.price<pr.value?' · est. '+dollars(x.price):'';
  const secondary=alt?.url?link(alt.url,'Also at '+alt.shop+hint):'';
  const extra=x.extra?link(x.extra,x.extraLabel):secondary;
- const cta=x.rollup?'<a class="cta" href="#projects/scopebuild">Telescope parts '+icon('Telescope',19)+'</a>':locked?'<span class="status">'+icon('locked',16)+(x.id==='fan'?'Included':x.group==='history'?'Already have':'Owned')+'</span>':link(store,retailer,'cta');
+ const cta=x.route?'<a class="cta" href="#'+clean(x.route)+'">'+clean(x.routeLabel)+'</a>':x.rollup?'<a class="cta" href="#projects/scopebuild">Telescope parts '+icon('Telescope',19)+'</a>':locked?'<span class="status">'+icon('locked',16)+(x.id==='fan'?'Included':x.group==='history'?'Already have':'Owned')+'</span>':link(store,retailer,'cta');
  const val=pr.value;
  const cost=val==null?'':'<div class="priceBlock"><strong>'+(val===0?'Free':(x.estimate||x.rollup?'~':'')+dollars(val))+'</strong><small class="'+(pr.live?'current':'')+'">'+clean(pr.label)+'</small></div>';
  return '<article class="item '+(x.star?'starred':'')+'"><span class="tile">'+icon(x.kind,25)+'</span><div class="copy">'+tag+'<h3>'+clean(x.name)+'</h3><p>'+clean(x.note)+'</p>'+extra+'</div>'+cost+cta+'</article>'
@@ -362,8 +377,8 @@ function render(){
  if(currentMode.dataset.state!==(search?'search':key)){currentMode.innerHTML=buttons;currentMode.dataset.state=search?'search':key}
  $('#intro').textContent=search?'':summary;
  $('#section').textContent=search?rows.length+' match'+(rows.length===1?'':'es'):heading;
- let showCost=!search&&(key==='gaming/parts'||key==='gaming/bundle'||section==='research'||key==='projects/scopebuild');
- $('#balance').innerHTML=showCost?'Estimated total <strong>'+dollars(total(rows))+'</strong>':'';
+ let showCost=!search&&(key==='gaming/parts'||key==='gaming/bundle'||section==='research'||key==='projects/scopebuild'||(section==='car'&&tab.startsWith('ftx')));
+ $('#balance').innerHTML=showCost?''+(section==='car'?'Estimated parts only':'Estimated total')+' <strong>'+dollars(total(rows))+'</strong>':'';
  const restore=$$('.group[open]').map(d=>d.querySelector('summary').textContent);
  let aside='';
  if(!search){
@@ -372,7 +387,7 @@ function render(){
   if(section==='research')aside='<p class="footnote">These are possible builds, not finalized orders. Choose one tier at a time. Optional items are excluded from the estimate.</p>';
   if(section==='books'&&tab==='free')aside='<p class="footnote">'+link(get('gr').extra,'Sean Carroll’s relativity lectures')+'</p>';
  }
- $('#results').innerHTML=rows.length?rows.map(item).join(''):'<div class="empty">No matches. <button id="clear">Clear search</button></div>';
+ $('#results').innerHTML=rows.length?(!search&&key==='books/languages'?['Chinese','Japanese','German','Spanish','French'].map(lang=>'<h3 class="list-heading">'+lang+'</h3>'+rows.filter(x=>x.topic===lang).map(item).join('')).join(''):!search&&section==='car'&&tab.startsWith('ftx')?'<h3 class="list-heading">Engine & supporting parts</h3>'+rows.filter(x=>x.group==='ftxcommon'&&x.st!=='note').map(item).join('')+'<h3 class="list-heading">'+(tab==='ftxmanual'?'Manual gearbox':'DSG gearbox')+'</h3>'+rows.filter(x=>x.group===tab).map(item).join('')+'<h3 class="list-heading">Work to quote separately</h3>'+rows.filter(x=>x.st==='note').map(item).join(''):rows.map(item).join('')):'<div class="empty">No matches. <button id="clear">Clear search</button></div>';
  $('#more').innerHTML=aside;for(const d of $$('.group'))if(restore.includes(d.querySelector('summary').textContent))d.open=true;
  $('#freshness').textContent=checked&&Date.now()-checked<86400000?'Store check · '+new Date(checked).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'}):'Prices are estimates · Dec 17, 2026';
 }
